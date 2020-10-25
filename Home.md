@@ -1,5 +1,7 @@
 Welcome to Fabrication, which is what happens when you let Una play a version of Minecraft that doesn't have Quark.
 
+It's specifically designed to work if it's only on the server or only on the client.
+
 Here is an exhaustive list of features:
 
 # FAQ
@@ -50,7 +52,7 @@ Examples:
 
 # Fixes
 
-## Sync Attacker Yaw ![](both-soft-badge)
+## Sync Attacker Yaw ![Server & Client (Client Optional)](https://img.shields.io/badge/-Server%20&%20Client%20(Client%20Optional)-yellow)
 **Key:** `fixes.sync_attacker_yaw`  
 **Client & Server** (Client Optional)  
 
@@ -66,13 +68,8 @@ Needed on both client and server, but doesn't break vanilla clients.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
 </a>
 
-## Furnace Minecart Pushing ![][server-badge]
+## Furnace Minecart Pushing ![Server Only](https://img.shields.io/badge/-Server%20Only-blue)
 
-## ![][client-badge]
-## ![][both-badge]
+## ![Client Only](https://img.shields.io/badge/-Client%20Only-brightgreen)
 
-
-[server-badge](https://img.shields.io/badge/-Server%20Only-blue)
-[client-badge](https://img.shields.io/badge/-Client%20Only-brightgreen)
-[both-badge](https://img.shields.io/badge/-Server%20&%20Client-orange)
-[both-soft-badge](https://img.shields.io/badge/-Server%20&%20Client%20(Client%20Optional)-yellow)
+## ![Server & Client](https://img.shields.io/badge/-Server%20&%20Client-orange)
