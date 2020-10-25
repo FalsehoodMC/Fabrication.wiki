@@ -325,7 +325,7 @@ left, cycling through enchants every second.
 **Client Only**  
 
 Makes tools enchanted with Silk Touch, Fortune, or Riptide show
-the first letter of that enchant in the bottom left.
+the first letter of that enchant in the top left.
 
 Never break an Ender Chest with the wrong tool again.
 
