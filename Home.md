@@ -10,6 +10,9 @@ No.
 ## Can you add X?
 Probably! Open an [issue](https://github.com/unascribed/Fabrication/issues).
 
+## Why the name Fabrication?
+Naming mods is hard.
+
 # General
 
 ## /fabrication command
@@ -40,8 +43,25 @@ Examples:
 ```
 /fabrication tag add fireproof
 /fabrication tag add invisible_to_mobs Bob
+/fabrication tag remove permanent_dolphins_grace NotADolphin
 /fabrication tag clear @a
 /fabrication tag get
 ```
 
-# WIP. Saving periodically so I don't lose progress.
+# Fixes
+
+## Sync Attacker Yaw
+**Key:** `fixes.sync_attacker_yaw`
+
+Makes the last attacker yaw field sync properly when the player is
+damaged, instead of always being zero. Causes the camera shake
+animation when being hurt to tilt away from the source of damage.
+
+Fixes [MC-26678](https://bugs.mojang.com/browse/MC-26678), which is closed as Won't Fix.
+
+Needed on both client and server, but doesn't break vanilla clients.
+
+<details>
+<summary>Demonstration video</summary>
+<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/original/cdc0d71d90a497b4.mp4"/>
+</details>
