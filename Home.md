@@ -1,0 +1,47 @@
+Welcome to Fabrication, which is what happens when you let Una play a version of Minecraft that doesn't have Quark.
+
+Here is an exhaustive list of features:
+
+# FAQ
+
+## Forge port?
+No.
+
+## Can you add X?
+Probably! Open an [issue](https://github.com/unascribed/Fabrication/issues).
+
+# General
+
+## /fabrication command
+Fabrication adds the cleverly named /fabrication command, with the following subcommands:
+
+### config
+Allows you to modify the fabrication.ini without restarting the game. If runtime_checks is enabled, you can even toggle *any* feature on and off at will.
+
+Examples:
+```
+/fabrication config get fixes.sync_attacker_yaw
+/fabrication config set tweaks.creepers_explode_when_on_fire true
+/fabrication config reload
+```
+
+### tag
+Allows you to assign or unassign various "tags" from players.
+
+Current valid tags:
+* **invisible_to_mobs** - The player cannot be targeted by mobs at all.
+* **no_hunger** - The player never loses food, and when they eat food it instead heals them directly.
+* **fireproof** - The player cannot take fire damage.
+* **can_breathe_water** - The player does not lose air while underwater.
+* **permanent_dolphins_grace** - The player always has Dolphin's Grace.
+* **permanent_conduit_power** - The player always has Conduit Power.
+
+Examples:
+```
+/fabrication tag add fireproof
+/fabrication tag add invisible_to_mobs Bob
+/fabrication tag clear @a
+/fabrication tag get
+```
+
+# WIP. Saving periodically so I don't lose progress.
