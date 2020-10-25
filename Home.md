@@ -612,7 +612,7 @@ Oak trees become apple trees. Because oak trees do not grow apples.
 <img src="https://blob.jortage.com/blobs/4/4b7/44b7b20a34e345ba01d8eff94dd63679c68073f456b28f67d8cf9bfb723d73f61687173c72f846d80dc4c392d5cb15ce5e6ffbd72f7a977723d682cfc699bcc3">
 
 # Situational
-# All Damage Is Fatal [new in 1.1]
+## All Damage Is Fatal [new in 1.1]
 **Key:** `situational.all_damage_is_fatal`  
 **Server Only**  
 
