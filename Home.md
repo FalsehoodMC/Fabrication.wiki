@@ -15,6 +15,9 @@ Probably! Open an [issue](https://github.com/unascribed/Fabrication/issues).
 ## Why the name Fabrication?
 Naming mods is hard.
 
+## What are the random low quality images in the feature list?
+Demonstration videos. Click on them.
+
 # General
 
 ## /fabrication command
@@ -67,7 +70,6 @@ All current profiles:
 <font size="2"><i>Bean icons by <a href="https://icons8.com">Icons8</a></i></font>
 
 # Fixes
-All options in this section
 
 ## Sync Attacker Yaw
 **Key:** `fixes.sync_attacker_yaw`  
@@ -86,5 +88,80 @@ Needed on both client and server, but doesn't break vanilla clients.
 </a>
 
 ## Furnace Minecart Pushing
+**Key:** `fixes.furnace_minecart_pushing`  
+**Server Only**  
+
+Right-clicking a furnace minecart with a non-fuel while it's out of
+fuel gives it a little bit of fuel, allowing you to "push" it.
+
+Removed some time after 17w46a (1.13 pre releases)
+
+<i><b>Note:</b> All furnace minecart tweaks enable a mixin that overwrites
+multiple methods in the furnace minecart entity. If you have another
+mod that changes furnace minecarts (wow!) then you'll need to disable
+this.</i>
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/405/original/d68bb9b4f7dbe58a.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/405/small/d68bb9b4f7dbe58a.png"/>
+</a>
+
+## Use Player List Name In Tag
+**Key:** `fixes.use_player_list_name_in_tag`  
+**Client Only**  
+
+Changes player name tags to match names in the player list. Good in
+combination with nickname mods like Drogtor.
+
+<img title="This one's just a screenshot." src="https://blob.jortage.com/blobs/3/f3d/3f3dd9dc5c84c8cb3da7086c96e0398943a64592d3850f065d7222d66db3489e7d185a08aec1e8c99ba748a69d05926337e7d8626cfe4a16d6ad2cfbdbe3e926"/>
+
+# Minor Mechanics
+
+## Feather Falling V
+**Key:** `minor_mechanics.feather_falling_five`  
+**Server Only**  
+
+Makes Feather Falling V a valid enchant that completely negates fall damage.
+Optionally does damage to the boots.
+
+If present on the client, makes the enchantment available in the Creative menu.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/407/original/963bd80217d76884.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/407/small/963bd80217d76884.png"/>
+</a>
+
+## Furnace Minecart Accepts Any Fuel
+**Key:** `minor_mechanics.furnace_minecart_any_fuel`  
+**Server Only**  
+
+Allows furnace minecarts to accept any furnace fuel, rather than just
+coal and charcoal.
+
+<i><b>Note:</b> All furnace minecart tweaks enable a mixin that overwrites
+multiple methods in the furnace minecart entity. If you have another
+mod that changes furnace minecarts (wow!) then you'll need to disable
+this.</i>
+
+## InfiBows
+**Key:** `minor_mechanics.infibows`  
+**Server Only**  
+
+Makes Infinity bows not require an arrow in your inventory to fire.
+
+If not present on client, firing bows with no arrows is a bit janky.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/417/original/1f9a0b1a5806d530.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/417/small/1f9a0b1a5806d530.png"/>
+</a>
+
+## Note Blocks Play On Landing
+**Key:** `minor_mechanics.note_blocks_play_on_landing`  
+**Server Only**  
+
+Makes note blocks play when landed on. The higher the entity fell, the louder the note will be.
+Also triggers Observers.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/422/original/b8a12995a027fb99.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/422/small/b8a12995a027fb99.png"/>
+</a>
 
 # WIP, just testing markup.
