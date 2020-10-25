@@ -50,7 +50,7 @@ Examples:
 
 # Fixes
 
-## Sync Attacker Yaw ![][both-soft-badge]
+## Sync Attacker Yaw ![](both-soft-badge)
 **Key:** `fixes.sync_attacker_yaw`  
 **Client & Server** (Client Optional)  
 
