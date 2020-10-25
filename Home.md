@@ -52,7 +52,7 @@ Examples:
 
 # Fixes
 
-## Sync Attacker Yaw ![Server & Client (Client Optional)](https://img.shields.io/badge/-Server%20&%20Client%20(Client%20Optional)-yellow)
+## Sync Attacker Yaw ![Server & Client (Client Optional)](https://unascribed.com/fabrication-icons/client-optional.svg)
 **Key:** `fixes.sync_attacker_yaw`  
 **Client & Server** (Client Optional)  
 
@@ -68,8 +68,8 @@ Needed on both client and server, but doesn't break vanilla clients.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
 </a>
 
-## Furnace Minecart Pushing ![Server Only](https://img.shields.io/badge/-Server%20Only-blue)
+## Furnace Minecart Pushing ![Server Only](https://unascribed.com/fabrication-icons/server-only.svg)
 
-## ![Client Only](https://img.shields.io/badge/-Client%20Only-brightgreen)
+## ![Client Only](https://unascribed.com/fabrication-icons/client-only.svg)
 
-## ![Server & Client](https://img.shields.io/badge/-Server%20&%20Client-orange)
+## ![Server & Client](https://unascribed.com/fabrication-icons/both.svg)
