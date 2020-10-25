@@ -21,6 +21,8 @@ Demonstration videos. Click on them.
 # General
 
 ## /fabrication command
+**Requires Fabric API**  
+
 Fabrication adds the cleverly named /fabrication command, with the following subcommands:
 
 ### config
@@ -37,8 +39,8 @@ Examples:
 Allows you to assign or unassign various "tags" from players.
 
 Current valid tags:
-* **invisible_to_mobs** - The player cannot be targeted by mobs at all.
-* **no_hunger** - The player never loses food, and when they eat food it instead heals them directly.
+* **invisible_to_mobs** - The player cannot be targeted by mobs at all. Sorta like Apathetic Mobs.
+* **no_hunger** - The player never loses food, and when they eat food it instead heals them directly. Sorta like Hunger Strike.
 * **fireproof** - The player cannot take fire damage.
 * **can_breathe_water** - The player does not lose air while underwater.
 * **permanent_dolphins_grace** - The player always has Dolphin's Grace.
@@ -141,6 +143,10 @@ multiple methods in the furnace minecart entity. If you have another
 mod that changes furnace minecarts (wow!) then you'll need to disable
 this.</i>
 
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/426/original/266ee6e853759936.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/426/small/266ee6e853759936.png"/>
+</a>
+
 ## InfiBows
 **Key:** `minor_mechanics.infibows`  
 **Server Only**  
@@ -164,4 +170,81 @@ Also triggers Observers.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/422/small/b8a12995a027fb99.png"/>
 </a>
 
-# WIP, just testing markup.
+## Fire Protection On Any Item
+**Key:** `minor_mechanics.fire_protection_on_any_item`  
+**Server Only**  
+
+Fire Protection can be applied to any enchantable item, and makes the item immune to fire and lava damage.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/037/original/9ac352cd52113aa9.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/037/small/9ac352cd52113aa9.png"/>
+</a>
+
+## Observers See Entities
+**Key:** `minor_mechanics.observers_see_entities`  
+**Server Only**  
+
+Allows observers with no block in front of them to detect entity movement.
+By default, only living entities are detected, to avoid breaking various vanilla
+contraptions.
+
+Not as laggy as it sounds.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/433/original/646102da536f77bd.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/433/small/646102da536f77bd.png"/>
+</a>
+
+## Exact Note Block Tuning
+**Key:** `minor_mechanics.exact_note_block_tuning`  
+**Server Only**  
+
+Right-clicking a note block with a stack of sticks sets its pitch to the
+size of the stack minus one.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/457/original/4bf3cc447c5bb8d2.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/457/small/4bf3cc447c5bb8d2.png"/>
+</a>
+
+## Note Block Notes
+**Key:** `minor_mechanics.note_block_notes`  
+**Server Only**  
+
+Tells you the note the note block has been tuned to when right-clicking
+it in your hotbar.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/432/original/e2613b01e0aa056d.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/432/small/e2613b01e0aa056d.png"/>
+</a>
+
+# Mechanics
+
+## Enhanced Moistness
+**Key:** `mechanics.enhanced_moistness`  
+**Server Only**  
+
+Entities are considered "wet" for 5 seconds after leaving a source of
+wetness. Additionally, lingering or splash water bottles inflict
+wetness. Also makes wet entities drip to show they're wet. Affects
+various vanilla mechanics including fire and undead burning.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/449/original/f87e8f077bce45c2.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/449/small/f87e8f077bce45c2.png"/>
+</a>
+
+# Utility
+
+## Mods Command
+**Key:** `utility.mods_command`  
+**Server Only**  
+**Requires Fabric API**  
+
+Adds a /mods command listing all mods on the server. Hovering over the mods
+shows their descriptions, clicking on them takes you to their homepage if they
+have one.
+
+If Bukkit is not present, also adds a /plugin command suggesting people use
+/mods instead.
+
+<img src="https://blob.jortage.com/blobs/5/dda/5dda8d1e49285f89a82f0da3fa2ab9bfcdbbd4583273551cf80a25f1fcc6c0c889cccb04cd4097d77cdac575e1b4826ae0d49ea991140c01f93d9686c506c222" alt="Also just a screenshot."/>
+
+# WIP - not yet exhaustive
