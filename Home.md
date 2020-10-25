@@ -2,7 +2,60 @@ Welcome to Fabrication, which is what happens when you let Una play a version of
 
 It's specifically designed to work if it's only on the server or only on the client.
 
-Here is an exhaustive list of features:
+- [FAQ](#faq)
+  * [Forge port?](#forge-port-)
+  * [Can you add X?](#can-you-add-x-)
+  * [Why the name Fabrication?](#why-the-name-fabrication-)
+  * [What are the random low quality images in the feature list?](#what-are-the-random-low-quality-images-in-the-feature-list-)
+- [General](#general)
+  * [/fabrication command](#-fabrication-command)
+    + [config](#config)
+    + [tag](#tag)
+  * [Profile](#profile)
+- [Fixes](#fixes)
+  * [Sync Attacker Yaw](#sync-attacker-yaw)
+  * [Furnace Minecart Pushing](#furnace-minecart-pushing)
+  * [Use Player List Name In Tag](#use-player-list-name-in-tag)
+- [Minor Mechanics](#minor-mechanics)
+  * [Feather Falling V](#feather-falling-v)
+  * [Furnace Minecart Accepts Any Fuel](#furnace-minecart-accepts-any-fuel)
+  * [InfiBows](#infibows)
+  * [Note Blocks Play On Landing](#note-blocks-play-on-landing)
+  * [Fire Protection On Any Item](#fire-protection-on-any-item)
+  * [Observers See Entities](#observers-see-entities)
+  * [Exact Note Block Tuning](#exact-note-block-tuning)
+  * [Note Block Notes](#note-block-notes)
+- [Mechanics](#mechanics)
+  * [Enhanced Moistness](#enhanced-moistness)
+- [Utility](#utility)
+  * [Mods Command](#mods-command)
+  * [Legacy Command Syntax](#legacy-command-syntax)
+  * [Books Show Enchants](#books-show-enchants)
+  * [Tools Show Important Enchant](#tools-show-important-enchant)
+- [Balance](#balance)
+  * [Faster Obsidian](#faster-obsidian)
+  * [Disable Prior Work Penalty](#disable-prior-work-penalty)
+  * [Soul Speed Doesn't Damage Boots](#soul-speed-doesn-t-damage-boots)
+  * [Infinity & Mending](#infinity---mending)
+  * [Hyperspeed Furnace Minecart](#hyperspeed-furnace-minecart)
+  * [Tridents Accept Power](#tridents-accept-power)
+  * [Tridents Accept Sharpness](#tridents-accept-sharpness)
+  * [Bedrock-Like Impaling](#bedrock-like-impaling)
+  * [Environmentally Friendly Creepers](#environmentally-friendly-creepers)
+- [Tweaks](#tweaks)
+  * [Creepers Explode When On Fire](#creepers-explode-when-on-fire)
+  * [Tridents In Void Return](#tridents-in-void-return)
+  * [Less Annoying Fire](#less-annoying-fire)
+  * [Less Restrictive Note Blocks](#less-restrictive-note-blocks)
+  * [Enchanted Item Long Despawn](#enchanted-item-long-despawn)
+  * [Cactus Walk Doesn't Hurt With Boots](#cactus-walk-doesn-t-hurt-with-boots)
+  * [Shulker Bullets Despawn On Death](#shulker-bullets-despawn-on-death)
+  * [Arrows Work In Water](#arrows-work-in-water)
+  * [Reverse Note Block Tuning](#reverse-note-block-tuning)
+- [Weird Tweaks](#weird-tweaks)
+  * [Endermen Don't Squeal](#endermen-don-t-squeal)
+  * [Disable Equip Sound](#disable-equip-sound)
+  * [Repelling Void](#repelling-void)
 
 # FAQ
 
@@ -444,4 +497,86 @@ On the client, just adjusts the note particle to fly the right direction.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/small/c7c534e1e7fe5b5c.png"/>
 </a>
 
-# WIP - not yet exhaustive
+## Enchanted Item Long Despawn
+**Key:** `tweaks.enchanted_item_long_despawn`  
+**Server Only**  
+
+Makes enchanted items despawn after 30 minutes instead of 5.
+
+I will *not* record a 30 minute video.
+
+## Cactus Walk Doesn't Hurt With Boots
+**Key:** `tweaks.cactus_walk_doesnt_hurt_with_boots`  
+**Server Only**  
+
+Makes walking on top of a cactus (not touching the side of one) with
+boots equipped not deal damage.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/original/342924dc570fc2e5.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/small/342924dc570fc2e5.png"/>
+</a>
+
+## Shulker Bullets Despawn On Death
+**Key:** `tweaks.shulker_bullets_despawn_on_death`  
+**Server Only**  
+
+Makes shulker bullets despawn when the shulker that shot them is killed.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/original/ddc6f5a3cb224549.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/small/ddc6f5a3cb224549.png"/>
+</a>
+
+## Arrows Work In Water
+**Key:** `tweaks.arrows_work_in_water`  
+**Server Only**  
+
+Reduces arrow drag in water by a fair bit to make bows useful underwater. Not
+nearly as good as a trident, but usable.
+
+## Reverse Note Block Tuning
+**Key:** `tweaks.reverse_note_block_tuning`  
+**Server Only**  
+
+Sneaking while tuning a note block reduces its pitch rather than increases.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/original/d7af820e55164007.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/small/d7af820e55164007.png"/>
+</a>
+
+# Weird Tweaks
+
+## Endermen Don't Squeal
+**Key:** `weird_tweaks.endermen_dont_squeal`  
+**Server and/or Client**  
+
+Makes Endermen not make their growling or screeching sounds when angry.
+
+On client, mutes the sounds for just you. This means angry endermen don't
+make ambient sounds.
+
+On server, replaces the angry ambient sound with the normal ambient sound
+for everyone. The stare sound is client-sided, unfortunately.
+
+## Disable Equip Sound
+**Key:** `weird_tweaks.disable_equip_sound`  
+**Server and/or Client**  
+
+Disables the unnecessary "Gear equips" sound that plays when your hands
+change, and is often glitchily played every tick. Armor equip sounds and
+other custom equip sounds remain unchanged. You won't even notice it's
+gone.
+
+On client, mutes it just for you.
+
+On server, prevents the sound from playing at all for everyone.
+
+## Repelling Void
+**Key:** `weird_tweaks.repelling_void`  
+**Server Only**  
+
+Players falling into the void teleports them back to the last place they
+were on the ground and deals 6 hearts of damage.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/original/37944dd5117683a0.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/small/37944dd5117683a0.png"/>
+</a>
