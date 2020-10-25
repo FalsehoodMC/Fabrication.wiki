@@ -53,6 +53,11 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Endermen Don't Squeal](#endermen-dont-squeal)
   * [Disable Equip Sound](#disable-equip-sound)
   * [Repelling Void](#repelling-void)
+- [Pedantry](#pedantry)
+  * [TNT Is Dynamite](#tnt-is-dynamite)
+  * [Oak Is Apple](#oak-is-apple)
+- [Situational](#situational)
+  * [All Damage Is Fatal](#all-damage-is-fatal)
 
 # FAQ
 
@@ -579,3 +584,36 @@ were on the ground and deals 6 hearts of damage.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/original/37944dd5117683a0.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/small/37944dd5117683a0.png"/>
 </a>
+
+# Pedantry
+## TNT Is Dynamite [new in 1.1]
+**Key:** `pedantry.tnt_is_dynamite`  
+**Client Only**  
+
+TNT is renamed to Dynamite and doesn't say TNT on it. TNT is more stable
+than Minecraft's representation of it, and the texture is clearly
+dynamite.
+
+(Technically dynamite is made from nitroglycerin, but nitro is so
+incredibly unstable that you would need to change a dozen different
+mechanics to make it "correct".)
+
+Gunpowder is renamed to Creeper Dust, because gunpowder is not that
+explosive.
+
+<img src="https://blob.jortage.com/blobs/d/10a/d10aa069061f69d00bf8d8a06c139d4b445e4cbd4dbc0c6f89f263b19774b3a1a08c19c91216cfcc7d7ec2729c8d1575352f9ea2b97ffdeea817c28ff6718305">
+
+## Oak Is Apple [new in 1.1]
+**Key:** `pedantry.oak_is_apple`  
+**Client Only**  
+
+Oak trees become apple trees. Because oak trees do not grow apples.
+
+<img src="https://blob.jortage.com/blobs/4/4b7/44b7b20a34e345ba01d8eff94dd63679c68073f456b28f67d8cf9bfb723d73f61687173c72f846d80dc4c392d5cb15ce5e6ffbd72f7a977723d682cfc699bcc3">
+
+# Situational
+# All Damage Is Fatal [new in 1.1]
+**Key:** `situational.all_damage_is_fatal`  
+**Server Only**  
+
+Any amount of damage done to an entity is unconditionally fatal.
