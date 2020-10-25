@@ -50,9 +50,26 @@ Examples:
 /fabrication tag get
 ```
 
-# Fixes
+## Profile
+Fabrication has a daunting number of options. For this reason, they're split up
+into sections, and there are a series of *profiles* that enable different
+sections by default.
 
-## Sync Attacker Yaw ![Server & Client (Client Optional)](https://unascribed.com/fabrication-icons/client-optional.svg)
+All current profiles:
+* <img src="https://unascribed.com/fabrication-icons/green.png" width="15" height="15"/> **Green** - Enables nothing. Build your own config.
+* <img src="https://unascribed.com/fabrication-icons/blonde.png" width="15" height="15"/> **Blonde** - Enables Fixes and Utility. Just the bare minimum. You like vanilla.
+* <img src="https://unascribed.com/fabrication-icons/light.png" width="15" height="15"/> **Light** - Blonde + Tweaks. Lightly opinionated and minor gameplay tweaks. Recommended.
+* <img src="https://unascribed.com/fabrication-icons/medium.png" width="15" height="15"/> **Medium** - Light + Minor Mechanics. Minor additions to vanilla mechanics.
+* <img src="https://unascribed.com/fabrication-icons/dark.png" width="15" height="15"/> **Dark** - Medium + Mechanics. Completely new mechanics.
+* <img src="https://unascribed.com/fabrication-icons/vienna.png" width="15" height="15"/> **Vienna** - Dark + Balance + Weird Tweaks. Spicy balance changes and opinionated tweaks. You agree with all of Una's opinions.
+* <img src="https://unascribed.com/fabrication-icons/burnt.png" width="15" height="15"/> **Burnt** - Enables *everything* that doesn't conflict, including ones Una doesn't use that are excluded from Vienna.
+
+<small>Bean icons by <a href="https://icons8.com">Icons8</a></small>
+
+# Fixes
+All options in this section
+
+## Sync Attacker Yaw
 **Key:** `fixes.sync_attacker_yaw`  
 **Client & Server** (Client Optional)  
 
@@ -68,8 +85,4 @@ Needed on both client and server, but doesn't break vanilla clients.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
 </a>
 
-## Furnace Minecart Pushing ![Server Only](https://unascribed.com/fabrication-icons/server-only.svg)
-
-## ![Client Only](https://unascribed.com/fabrication-icons/client-only.svg)
-
-## ![Server & Client](https://unascribed.com/fabrication-icons/both.svg)
+## Furnace Minecart Pushing
