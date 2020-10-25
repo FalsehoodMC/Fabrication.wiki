@@ -477,6 +477,8 @@ their return timer upon falling into the void.
 Makes the "on fire" overlay half as tall, and removes it completely if
 you have Fire Resistance.
 
+Especially nice with resource packs like Faithful that have tall fire textures.
+
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/original/c4a8aa5d6e10fd40.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/small/c4a8aa5d6e10fd40.png"/>
 </a>
