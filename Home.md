@@ -242,9 +242,206 @@ Adds a /mods command listing all mods on the server. Hovering over the mods
 shows their descriptions, clicking on them takes you to their homepage if they
 have one.
 
-If Bukkit is not present, also adds a /plugin command suggesting people use
+If Bukkit is not present, also adds a /plugins command suggesting people use
 /mods instead.
 
 <img src="https://blob.jortage.com/blobs/5/dda/5dda8d1e49285f89a82f0da3fa2ab9bfcdbbd4583273551cf80a25f1fcc6c0c889cccb04cd4097d77cdac575e1b4826ae0d49ea991140c01f93d9686c506c222" alt="Also just a screenshot."/>
+
+## Legacy Command Syntax
+**Key:** `utility.legacy_command_syntax`  
+**Server Only**  
+**Requires Fabric API**  
+
+Allows numeric arguments to /gamemode and /difficulty, re-adds /toggledownfall,
+and allows TitleCase arguments to /summon.
+
+Old habits die hard.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/original/6ed71090d4ddd388.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/small/6ed71090d4ddd388.png"/>
+</a>
+
+## Books Show Enchants
+**Key:** `utility.books_show_enchants`  
+**Client Only**  
+
+Makes enchanted books show the first letter of their enchants in the bottom
+left, cycling through enchants every second.
+
+<img src="https://blob.jortage.com/blobs/6/870/6870e6af35a37322e2b551359599fe04c91a55e2d0a686ab29fbb7e250d1f5ae13a9718a9290933efb9737db949bb58d0491ec58f3753e5bb736c50e235624ab" alt="Another screenshot."/>
+
+## Tools Show Important Enchant
+**Key:** `utility.tools_show_important_enchant`  
+**Client Only**  
+
+Makes tools enchanted with Silk Touch, Fortune, or Riptide show
+the first letter of that enchant in the bottom left.
+
+Never break an Ender Chest with the wrong tool again.
+
+<img src="https://blob.jortage.com/blobs/5/189/5189cdb22986ef16ce0477061427aa98cf8a1a07ece8d852e3a75ce3d308cecf57f6723370705cd1739aa3a281d690f07fd8ebfe8aa7565768fd09f67c76ca38" alt="Screenshot!!"/>
+
+# Balance
+
+## Faster Obsidian
+**Key:** `balance.faster_obsidian`  
+**Server & Client**  
+
+Makes obsidian break 3× faster.
+
+Doesn't work right if the server or client is missing Fabrication or has this
+option turned off.
+
+## Disable Prior Work Penalty
+**Key:** `balance.faster_obsidian`  
+**Server Only**  
+
+Disables the anvil prior work penalty when an item has been worked multiple
+times. Makes non-Mending tools relevant, and makes putting books on tools
+easier.
+
+If only on the server and not the client, the wrong level cost will briefly
+be displayed before being corrected.
+
+<i>This is hard to demonstrate with a screenshot or video.</i>
+
+## Soul Speed Doesn't Damage Boots
+**Key:** `balance.soul_speed_doesnt_damage_boots`  
+**Server Only**  
+
+Makes running on soul blocks with Soul Speed not deal damage to your boots.
+
+## Infinity & Mending
+**Key:** `balance.infinity_mending`  
+**Server Only**  
+**Not Enabled in Vienna Profile (i.e. not endorsed)**  
+
+Makes Mending and Infinity compatible enchantments.
+
+<img src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/511/original/90cb0d944c4c73ef.png" alt="Screenshot, again."/>
+
+## Hyperspeed Furnace Minecart
+**Key:** `balance.hyperspeed_furnace_minecart`  
+**Server Only**  
+
+Makes furnace minecarts very fast.
+
+An attempt to make rail transport relevant again, as well as furnace
+carts, in a world with ice roads, swimming, elytra, etc.
+
+<b>Warning:</b> These carts are so fast that they sometimes fall off of track
+corners. Make sure to surround track corners with blocks.
+
+<i><b>Note:</b> All furnace minecart tweaks enable a mixin that overwrites
+multiple methods in the furnace minecart entity. If you have another
+mod that changes furnace minecarts (wow!) then you'll need to disable
+this.</i>
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/498/original/2fc2d0b65f725928.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/498/small/2fc2d0b65f725928.png"/>
+</a>
+
+## Tridents Accept Power
+**Key:** `balance.tridents_accept_power`  
+**Server Only**  
+
+Allows tridents to accept the Power enchantment, increasing their ranged
+damage. It's pitiful that tridents only deal as much damage as an
+unenchanted bow and this cannot be improved at all other than via
+Impaling, which is exclusive to water.
+
+Power is considered incompatible with Sharpness and Impaling.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/366/original/94cd101c4369072b.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/366/small/94cd101c4369072b.png"/>
+</a>
+
+## Tridents Accept Sharpness
+**Key:** `balance.tridents_accept_sharpness`  
+**Server Only**  
+
+Allows tridents to accept the Sharpness enchantment, increasing their
+melee damage. See above for justification.
+
+Sharpness is considered incompatible with Power and Impaling.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/487/original/afc8406f5e3f896e.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/487/small/afc8406f5e3f896e.png"/>
+</a>
+
+## Bedrock-Like Impaling
+**Key:** `balance.bedrock_impaling`  
+**Server Only**  
+
+Makes the Impaling enchantment act like it does in Bedrock Edition and
+Combat Test 4. Namely, it deals bonus damage to anything that is in
+water or rain (i.e. is wet), instead of only aquatic mobs.
+
+Interacts with Enhanced Moistness.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/524/original/e6675094d120a786.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/524/small/e6675094d120a786.png"/>
+</a>
+
+(Demo video also has Enhanced Moistness enabled and is from before the sounds for
+entities dripping was finalized.)
+
+## Environmentally Friendly Creepers
+**Key:** `balance.environmentally_friendly_creepers`  
+**Server Only**  
+
+Creeper explosions deal entity damage, but not block damage, even
+if mobGriefing is true.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/496/original/21dde7854d3eb654.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/496/small/21dde7854d3eb654.png"/>
+</a>
+
+# Tweaks
+
+## Creepers Explode When On Fire
+**Key:** `tweaks.creepers_explode_when_on_fire`  
+**Server Only**  
+
+Causes creepers to light their fuses when lit on fire. Just because.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/original/74daded83be254dc.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/small/74daded83be254dc.png"/>
+</a>
+
+## Tridents In Void Return
+**Key:** `tweaks.tridents_in_void_return`  
+**Server Only**  
+
+Makes Loyalty tridents immune to void damage, and causes them to start
+their return timer upon falling into the void.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/original/2fe9895484c36772.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/small/2fe9895484c36772.png"/>
+</a>
+
+## Less Annoying Fire
+**Key:** `tweaks.less_annoying_fire`  
+**Client Only**  
+
+Makes the "on fire" overlay half as tall, and removes it completely if
+you have Fire Resistance.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/original/c4a8aa5d6e10fd40.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/small/c4a8aa5d6e10fd40.png"/>
+</a>
+
+## Less Restrictive Note Blocks
+**Key:** `tweaks.less_restrictive_note_blocks`  
+**Server & Client (Client Optional)**  
+
+Allows note blocks to play if any block next to them has a nonsolid
+face, instead of only if the block above is air.
+
+On the client, just adjusts the note particle to fly the right direction.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/original/c7c534e1e7fe5b5c.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/small/c7c534e1e7fe5b5c.png"/>
+</a>
 
 # WIP - not yet exhaustive
