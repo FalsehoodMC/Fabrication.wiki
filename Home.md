@@ -343,7 +343,7 @@ Doesn't work right if the server or client is missing Fabrication or has this
 option turned off.
 
 ## Disable Prior Work Penalty
-**Key:** `balance.faster_obsidian`  
+**Key:** `balance.disable_prior_work_penalty`  
 **Server Only**  
 
 Disables the anvil prior work penalty when an item has been worked multiple
