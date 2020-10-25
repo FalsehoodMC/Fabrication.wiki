@@ -56,15 +56,15 @@ into sections, and there are a series of *profiles* that enable different
 sections by default.
 
 All current profiles:
-* <img src="https://unascribed.com/fabrication-icons/green.png" width="15" height="15"/> **Green** - Enables nothing. Build your own config.
-* <img src="https://unascribed.com/fabrication-icons/blonde.png" width="15" height="15"/> **Blonde** - Enables Fixes and Utility. Just the bare minimum. You like vanilla.
-* <img src="https://unascribed.com/fabrication-icons/light.png" width="15" height="15"/> **Light** - Blonde + Tweaks. Lightly opinionated and minor gameplay tweaks. Recommended.
-* <img src="https://unascribed.com/fabrication-icons/medium.png" width="15" height="15"/> **Medium** - Light + Minor Mechanics. Minor additions to vanilla mechanics.
-* <img src="https://unascribed.com/fabrication-icons/dark.png" width="15" height="15"/> **Dark** - Medium + Mechanics. Completely new mechanics.
-* <img src="https://unascribed.com/fabrication-icons/vienna.png" width="15" height="15"/> **Vienna** - Dark + Balance + Weird Tweaks. Spicy balance changes and opinionated tweaks. You agree with all of Una's opinions.
-* <img src="https://unascribed.com/fabrication-icons/burnt.png" width="15" height="15"/> **Burnt** - Enables *everything* that doesn't conflict, including ones Una doesn't use that are excluded from Vienna.
+* <img src="https://unascribed.com/fabrication-icons/green.png" width="20" height="20"/> **Green** - Enables nothing. Build your own config.
+* <img src="https://unascribed.com/fabrication-icons/blonde.png" width="20" height="20"/> **Blonde** - Enables Fixes and Utility. Just the bare minimum. You like vanilla.
+* <img src="https://unascribed.com/fabrication-icons/light.png" width="20" height="20"/> **Light** - Blonde + Tweaks. Lightly opinionated and minor gameplay tweaks. Recommended.
+* <img src="https://unascribed.com/fabrication-icons/medium.png" width="20" height="20"/> **Medium** - Light + Minor Mechanics. Minor additions to vanilla mechanics.
+* <img src="https://unascribed.com/fabrication-icons/dark.png" width="20" height="20"/> **Dark** - Medium + Mechanics. Completely new mechanics.
+* <img src="https://unascribed.com/fabrication-icons/vienna.png" width="20" height="20"/> **Vienna** - Dark + Balance + Weird Tweaks. Spicy balance changes and opinionated tweaks. You agree with all of Una's opinions.
+* <img src="https://unascribed.com/fabrication-icons/burnt.png" width="20" height="20"/> **Burnt** - Enables *everything* that doesn't conflict, including ones Una doesn't use that are excluded from Vienna.
 
-<small>Bean icons by <a href="https://icons8.com">Icons8</a></small>
+<font size="2"><i>Bean icons by <a href="https://icons8.com">Icons8</a></i></font>
 
 # Fixes
 All options in this section
