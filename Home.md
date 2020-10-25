@@ -2,13 +2,10 @@ Welcome to Fabrication, which is what happens when you let Una play a version of
 
 It's specifically designed to work if it's only on the server or only on the client.
 
+# Table of Contents
 - [FAQ](#faq)
-  * [Forge port?](#forge-port-)
-  * [Can you add X?](#can-you-add-x-)
-  * [Why the name Fabrication?](#why-the-name-fabrication-)
-  * [What are the random low quality images in the feature list?](#what-are-the-random-low-quality-images-in-the-feature-list-)
 - [General](#general)
-  * [/fabrication command](#-fabrication-command)
+  * [/fabrication command](#fabrication-command)
     + [config](#config)
     + [tag](#tag)
   * [Profile](#profile)
@@ -35,8 +32,8 @@ It's specifically designed to work if it's only on the server or only on the cli
 - [Balance](#balance)
   * [Faster Obsidian](#faster-obsidian)
   * [Disable Prior Work Penalty](#disable-prior-work-penalty)
-  * [Soul Speed Doesn't Damage Boots](#soul-speed-doesn-t-damage-boots)
-  * [Infinity & Mending](#infinity---mending)
+  * [Soul Speed Doesn't Damage Boots](#soul-speed-doesnt-damage-boots)
+  * [Infinity & Mending](#infinity--mending)
   * [Hyperspeed Furnace Minecart](#hyperspeed-furnace-minecart)
   * [Tridents Accept Power](#tridents-accept-power)
   * [Tridents Accept Sharpness](#tridents-accept-sharpness)
@@ -48,12 +45,12 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Less Annoying Fire](#less-annoying-fire)
   * [Less Restrictive Note Blocks](#less-restrictive-note-blocks)
   * [Enchanted Item Long Despawn](#enchanted-item-long-despawn)
-  * [Cactus Walk Doesn't Hurt With Boots](#cactus-walk-doesn-t-hurt-with-boots)
+  * [Cactus Walk Doesn't Hurt With Boots](#cactus-walk-doesnt-hurt-with-boots)
   * [Shulker Bullets Despawn On Death](#shulker-bullets-despawn-on-death)
   * [Arrows Work In Water](#arrows-work-in-water)
   * [Reverse Note Block Tuning](#reverse-note-block-tuning)
 - [Weird Tweaks](#weird-tweaks)
-  * [Endermen Don't Squeal](#endermen-don-t-squeal)
+  * [Endermen Don't Squeal](#endermen-dont-squeal)
   * [Disable Equip Sound](#disable-equip-sound)
   * [Repelling Void](#repelling-void)
 
