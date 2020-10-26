@@ -649,3 +649,7 @@ Oak trees become apple trees. Because oak trees do not grow apples.
 **Server Only**  
 
 Any amount of damage done to an entity is unconditionally fatal.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/802/original/de65e3111ff5d19c.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/802/small/de65e3111ff5d19c.png"/>
+</a>
