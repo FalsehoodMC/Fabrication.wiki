@@ -55,8 +55,8 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Disable Equip Sound](#disable-equip-sound)
   * [Repelling Void](#repelling-void)
 - [Pedantry](#pedantry)
-  * [TNT Is Dynamite (New In 1.0.1)](#tnt-is-dynamite)
-  * [Oak Is Apple (New In 1.0.1)](#oak-is-apple)
+  * [TNT Is Dynamite (New In 1.0.1)](#tnt-is-dynamite-new-in-101)
+  * [Oak Is Apple (New In 1.0.1)](#oak-is-apple-new-in-101)
 - [Situational](#situational)
   * [All Damage Is Fatal (New In 1.0.1)](#all-damage-is-fatal-new-in-101)
 
@@ -593,6 +593,8 @@ On server, prevents the sound from playing at all for everyone.
 ## Repelling Void
 **Key:** `weird_tweaks.repelling_void`  
 **Server Only**  
+
+(Alternatively, "Deja Void")
 
 Players falling into the void teleports them back to the last place they
 were on the ground and deals 6 hearts of damage.
