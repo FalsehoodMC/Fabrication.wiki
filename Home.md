@@ -177,7 +177,8 @@ combination with nickname mods like Drogtor.
 **Client Only**  
 
 Makes textures not tick while the game is paused and entirely stops the
-game clock.
+game clock. If an unrecognized or opaque screen is opened, the game clock
+resumes to avoid breaking things.
 
 The following screenshot does not need to be a video; this screen is completely
 still. In vanilla, the fire would still be animating and so would the sword glint.
