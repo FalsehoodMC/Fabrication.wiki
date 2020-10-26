@@ -23,6 +23,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Observers See Entities](#observers-see-entities)
   * [Exact Note Block Tuning](#exact-note-block-tuning)
   * [Note Block Notes](#note-block-notes)
+  * [Spiders Can't Climb Glazed Terracotta (New In 1.0.2)](spiders-cant-climb-glazed-terracotta-new-in-102)
 - [Mechanics](#mechanics)
   * [Enhanced Moistness](#enhanced-moistness)
 - [Utility](#utility)
@@ -283,6 +284,19 @@ it in your hotbar.
 
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/432/original/e2613b01e0aa056d.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/432/small/e2613b01e0aa056d.png"/>
+</a>
+
+## Spiders Can't Climb Glazed Terracotta (New In 1.0.2)
+**Key:** `minor_mechanics.spiders_cant_climb_glazed_terracotta`  
+**Server Only**  
+
+Makes spiders unable to climb glazed terracotta, to make farming them less of a
+chore if you go to the trouble to make glazed terracotta.
+
+Logic: Slime blocks can't stick to glazed terracotta.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/original/69abbcd7e1c44f03.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/small/69abbcd7e1c44f03.png"/>
 </a>
 
 # Mechanics
