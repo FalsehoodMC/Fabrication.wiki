@@ -13,7 +13,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Sync Attacker Yaw](#sync-attacker-yaw)
   * [Furnace Minecart Pushing](#furnace-minecart-pushing)
   * [Use Player List Name In Tag](#use-player-list-name-in-tag)
-  * [Better Pause Freezing (New In 1.1)](#better-pause-freezing-new-in-11)
+  * [Better Pause Freezing (New In 1.0.1)](#better-pause-freezing-new-in-101)
 - [Minor Mechanics](#minor-mechanics)
   * [Feather Falling V](#feather-falling-v)
   * [Furnace Minecart Accepts Any Fuel](#furnace-minecart-accepts-any-fuel)
@@ -55,10 +55,10 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Disable Equip Sound](#disable-equip-sound)
   * [Repelling Void](#repelling-void)
 - [Pedantry](#pedantry)
-  * [TNT Is Dynamite (New In 1.1)](#tnt-is-dynamite)
-  * [Oak Is Apple (New In 1.1)](#oak-is-apple)
+  * [TNT Is Dynamite (New In 1.0.1)](#tnt-is-dynamite)
+  * [Oak Is Apple (New In 1.0.1)](#oak-is-apple)
 - [Situational](#situational)
-  * [All Damage Is Fatal (New In 1.1)](#all-damage-is-fatal-new-in-11)
+  * [All Damage Is Fatal (New In 1.0.1)](#all-damage-is-fatal-new-in-101)
 
 # FAQ
 
@@ -172,7 +172,7 @@ combination with nickname mods like Drogtor.
 
 <img title="This one's just a screenshot." src="https://blob.jortage.com/blobs/3/f3d/3f3dd9dc5c84c8cb3da7086c96e0398943a64592d3850f065d7222d66db3489e7d185a08aec1e8c99ba748a69d05926337e7d8626cfe4a16d6ad2cfbdbe3e926"/>
 
-## Better Pause Freezing (New in 1.1)
+## Better Pause Freezing (New in 1.0.1)
 **Key:** `fixes.better_pause_freezing`  
 **Client Only**  
 
@@ -602,7 +602,7 @@ were on the ground and deals 6 hearts of damage.
 </a>
 
 # Pedantry
-## TNT Is Dynamite (New In 1.1)
+## TNT Is Dynamite (New In 1.0.1)
 **Key:** `pedantry.tnt_is_dynamite`  
 **Client Only**  
 
@@ -619,7 +619,7 @@ explosive.
 
 <img src="https://blob.jortage.com/blobs/d/10a/d10aa069061f69d00bf8d8a06c139d4b445e4cbd4dbc0c6f89f263b19774b3a1a08c19c91216cfcc7d7ec2729c8d1575352f9ea2b97ffdeea817c28ff6718305">
 
-## Oak Is Apple (New In 1.1)
+## Oak Is Apple (New In 1.0.1)
 **Key:** `pedantry.oak_is_apple`  
 **Client Only**  
 
@@ -628,7 +628,7 @@ Oak trees become apple trees. Because oak trees do not grow apples.
 <img src="https://blob.jortage.com/blobs/4/4b7/44b7b20a34e345ba01d8eff94dd63679c68073f456b28f67d8cf9bfb723d73f61687173c72f846d80dc4c392d5cb15ce5e6ffbd72f7a977723d682cfc699bcc3">
 
 # Situational
-## All Damage Is Fatal (New In 1.1)
+## All Damage Is Fatal (New In 1.0.1)
 **Key:** `situational.all_damage_is_fatal`  
 **Server Only**  
 
