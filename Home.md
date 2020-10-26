@@ -23,7 +23,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Observers See Entities](#observers-see-entities)
   * [Exact Note Block Tuning](#exact-note-block-tuning)
   * [Note Block Notes](#note-block-notes)
-  * [Spiders Can't Climb Glazed Terracotta (New In 1.0.2)](spiders-cant-climb-glazed-terracotta-new-in-102)
+  * [Spiders Can't Climb Glazed Terracotta (New In 1.0.2)](#spiders-cant-climb-glazed-terracotta-new-in-102)
 - [Mechanics](#mechanics)
   * [Enhanced Moistness](#enhanced-moistness)
 - [Utility](#utility)
