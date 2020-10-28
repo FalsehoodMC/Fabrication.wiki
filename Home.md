@@ -106,6 +106,8 @@ Current valid tags:
 * **can_breathe_water** - The player does not lose air while underwater.
 * **permanent_dolphins_grace** - The player always has Dolphin's Grace.
 * **permanent_conduit_power** - The player always has Conduit Power.
+* **scares_creepers** - (New In 1.1) The player scares creepers.
+* **no_phantoms** - (New In 1.1) The player cannot have phantoms spawn on them.
 
 Examples:
 ```
