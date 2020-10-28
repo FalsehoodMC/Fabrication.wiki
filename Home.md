@@ -51,6 +51,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Enchanted Item Long Despawn (Removed In 1.1)](#enchanted-item-long-despawn-removed-in-11)
   * [Cactus Walk Doesn't Hurt With Boots](#cactus-walk-doesnt-hurt-with-boots)
   * [Cactus Brush Doesn't Hurt With Chest (New In 1.1)](#cactus-brush-doesnt-hurt-with-chest-new-in-11)
+  * [Bush Walk Doesn't Hurt With Armor (New In 1.1)](#bush-walk-doesnt-hurt-with-armor-new-in-11)
   * [Shulker Bullets Despawn On Death](#shulker-bullets-despawn-on-death)
   * [Arrows Work In Water](#arrows-work-in-water)
   * [Reverse Note Block Tuning](#reverse-note-block-tuning)
@@ -587,6 +588,18 @@ a chestplate equipped not deal damage.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/original/fabb7778f7af46e1.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/small/fabb7778f7af46e1.png"/>
 </a>
+
+## Bush Walk Doesn't Hurt With Armor (New In 1.1)
+**Key:** `tweaks.bush_walk_doesnt_hurt_with_armor`  
+**Server Only**  
+
+Makes walking through berry bushes with leggings and boots
+equipped not deal damage.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/original/6283fffdf88f601e.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/small/6283fffdf88f601e.png"/>
+</a>
+
 
 ## Shulker Bullets Despawn On Death
 **Key:** `tweaks.shulker_bullets_despawn_on_death`  
