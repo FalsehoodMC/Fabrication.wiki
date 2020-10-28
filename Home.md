@@ -50,6 +50,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Less Restrictive Note Blocks](#less-restrictive-note-blocks)
   * [Enchanted Item Long Despawn (Removed In 1.1)](#enchanted-item-long-despawn-removed-in-11)
   * [Cactus Walk Doesn't Hurt With Boots](#cactus-walk-doesnt-hurt-with-boots)
+  * [Cactus Brush Doesn't Hurt With Chest (New In 1.1)](#cactus-brush-doesnt-hurt-with-chest-new-in-11)
   * [Shulker Bullets Despawn On Death](#shulker-bullets-despawn-on-death)
   * [Arrows Work In Water](#arrows-work-in-water)
   * [Reverse Note Block Tuning](#reverse-note-block-tuning)
@@ -574,6 +575,17 @@ boots equipped not deal damage.
 
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/original/342924dc570fc2e5.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/small/342924dc570fc2e5.png"/>
+</a>
+
+## Cactus Brush Doesn't Hurt With Chest (New In 1.1)
+**Key:** `tweaks.cactus_brush_doesnt_hurt_with_chest`  
+**Server Only**  
+
+Makes touching the side of a cactus (not walking on top of one) with
+a chestplate equipped not deal damage.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/original/fabb7778f7af46e1.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/small/fabb7778f7af46e1.png"/>
 </a>
 
 ## Shulker Bullets Despawn On Death
