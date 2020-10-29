@@ -194,12 +194,10 @@ combination with nickname mods like Drogtor.
 **Key:** `fixes.better_pause_freezing`  
 **Client Only**  
 
-Makes textures not tick while the game is paused and entirely stops the
-game clock. If an unrecognized or opaque screen is opened, the game clock
-resumes to avoid breaking things.
+Makes textures not tick while the game is paused.
 
 The following screenshot does not need to be a video; this screen is completely
-still. In vanilla, the fire would still be animating and so would the sword glint.
+still. In vanilla, the fire would still be animating.
 
 <img src="https://blob.jortage.com/blobs/0/2ed/02eda52df7886dd110d26881e9b349f7795260d63e0ee6269ccd9f85e76ad099a9cc352e47a99e82bedb95bb99872065aa8d74248f0a526152a083aaa1fcb330">
 
