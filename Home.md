@@ -43,6 +43,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Tridents Accept Sharpness](#tridents-accept-sharpness)
   * [Bedrock-Like Impaling](#bedrock-like-impaling)
   * [Environmentally Friendly Creepers](#environmentally-friendly-creepers)
+  * [Anvils Take Damage Only When Falling (New In 1.1)](#anvils-take-damage-only-when-falling-new-in-11)
 - [Tweaks](#tweaks)
   * [Creepers Explode When On Fire](#creepers-explode-when-on-fire)
   * [Tridents In Void Return](#tridents-in-void-return)
@@ -509,6 +510,14 @@ if mobGriefing is true.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/496/original/21dde7854d3eb654.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/496/small/21dde7854d3eb654.png"/>
 </a>
+
+## Anvils Take Damage Only When Falling (New In 1.1)
+**Key:** `balance.anvil_damage_only_on_fall`  
+**Server Only**  
+**Not Enabled in Vienna Profile (i.e. not endorsed)**  
+
+Anvils only take damage when falling from a height rather than randomly
+after being used.
 
 # Tweaks
 
