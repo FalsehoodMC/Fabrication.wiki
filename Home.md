@@ -15,35 +15,13 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Furnace Minecart Pushing](#furnace-minecart-pushing)
   * [Use Player List Name In Tag](#use-player-list-name-in-tag)
   * [Better Pause Freezing (New In 1.0.1)](#better-pause-freezing-new-in-101)
-- [Minor Mechanics](#minor-mechanics)
-  * [Feather Falling V](#feather-falling-v)
-  * [Furnace Minecart Accepts Any Fuel](#furnace-minecart-accepts-any-fuel)
-  * [InfiBows](#infibows)
-  * [Note Blocks Play On Landing](#note-blocks-play-on-landing)
-  * [Fire Protection On Any Item](#fire-protection-on-any-item)
-  * [Observers See Entities](#observers-see-entities)
-  * [Exact Note Block Tuning](#exact-note-block-tuning)
-  * [Note Block Notes](#note-block-notes)
-  * [Spiders Can't Climb Glazed Terracotta (New In 1.0.2)](#spiders-cant-climb-glazed-terracotta-new-in-102)
-- [Mechanics](#mechanics)
-  * [Enhanced Moistness](#enhanced-moistness)
+  * [Inanimates Can Be Invisible (New In 1.1.1)](#inanimates-can-be-invisible-new-in-111)
 - [Utility](#utility)
   * [Mods Command](#mods-command)
   * [Legacy Command Syntax](#legacy-command-syntax)
   * [Books Show Enchants](#books-show-enchants)
   * [Tools Show Important Enchant](#tools-show-important-enchant)
   * [Despawning Items Blink (New In 1.1)](#despawning-items-blink-new-in-11)
-- [Balance](#balance)
-  * [Faster Obsidian](#faster-obsidian)
-  * [Disable Prior Work Penalty](#disable-prior-work-penalty)
-  * [Soul Speed Doesn't Damage Boots](#soul-speed-doesnt-damage-boots)
-  * [Infinity & Mending](#infinity--mending)
-  * [Hyperspeed Furnace Minecart](#hyperspeed-furnace-minecart)
-  * [Tridents Accept Power](#tridents-accept-power)
-  * [Tridents Accept Sharpness](#tridents-accept-sharpness)
-  * [Bedrock-Like Impaling](#bedrock-like-impaling)
-  * [Environmentally Friendly Creepers](#environmentally-friendly-creepers)
-  * [Anvils Take Damage Only When Falling (New In 1.1)](#anvils-take-damage-only-when-falling-new-in-11)
 - [Tweaks](#tweaks)
   * [Creepers Explode When On Fire](#creepers-explode-when-on-fire)
   * [Tridents In Void Return](#tridents-in-void-return)
@@ -56,6 +34,34 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Shulker Bullets Despawn On Death](#shulker-bullets-despawn-on-death)
   * [Arrows Work In Water](#arrows-work-in-water)
   * [Reverse Note Block Tuning](#reverse-note-block-tuning)
+  * [Campfires Place Unlit (New In 1.1.1)](#campfires-place-unlit-new-in-111)
+- [Minor Mechanics](#minor-mechanics)
+  * [Feather Falling V](#feather-falling-v)
+  * [Furnace Minecart Accepts Any Fuel](#furnace-minecart-accepts-any-fuel)
+  * [InfiBows](#infibows)
+  * [Note Blocks Play On Landing](#note-blocks-play-on-landing)
+  * [Fire Protection On Any Item](#fire-protection-on-any-item)
+  * [Observers See Entities](#observers-see-entities)
+  * [Exact Note Block Tuning](#exact-note-block-tuning)
+  * [Note Block Notes](#note-block-notes)
+  * [Spiders Can't Climb Glazed Terracotta (New In 1.0.2)](#spiders-cant-climb-glazed-terracotta-new-in-102)
+  * [Water Fills On Break (New In 1.1.1)](#water-fills-on-break-new-in-111)
+  * [Invisiblity Splash On Inanimates (New In 1.1.1)](#invisibility-splash-on-inanimates-new-in-111)
+  * [Fire Aspect Is Flint And Steel (New In 1.1.1)](#fire-aspect-is-flint-and-steel-new-in-111)
+- [Mechanics](#mechanics)
+  * [Enhanced Moistness](#enhanced-moistness)
+  * [Slow Fall Splash On Inanimates (New In 1.1.1)](#slow-fall-splash-on-inanimates-new-in-111)
+- [Balance](#balance)
+  * [Faster Obsidian](#faster-obsidian)
+  * [Disable Prior Work Penalty](#disable-prior-work-penalty)
+  * [Soul Speed Doesn't Damage Boots](#soul-speed-doesnt-damage-boots)
+  * [Infinity & Mending](#infinity--mending)
+  * [Hyperspeed Furnace Minecart](#hyperspeed-furnace-minecart)
+  * [Tridents Accept Power](#tridents-accept-power)
+  * [Tridents Accept Sharpness](#tridents-accept-sharpness)
+  * [Bedrock-Like Impaling](#bedrock-like-impaling)
+  * [Environmentally Friendly Creepers](#environmentally-friendly-creepers)
+  * [Anvils Take Damage Only When Falling (New In 1.1)](#anvils-take-damage-only-when-falling-new-in-11)
 - [Weird Tweaks](#weird-tweaks)
   * [Endermen Don't Squeal](#endermen-dont-squeal)
   * [Disable Equip Sound](#disable-equip-sound)
@@ -201,6 +207,206 @@ still. In vanilla, the fire would still be animating.
 
 <img src="https://blob.jortage.com/blobs/0/2ed/02eda52df7886dd110d26881e9b349f7795260d63e0ee6269ccd9f85e76ad099a9cc352e47a99e82bedb95bb99872065aa8d74248f0a526152a083aaa1fcb330">
 
+## Inanimates Can Be Invisible (New In 1.1.1)
+**Key:** `fixes.inanimates_can_be_invisible`  
+**Client Only**  
+
+Makes inanimate entities honor the "invisible" tag sent by the server.
+Does nothing on its own; the server must have something that marks inanimate
+entities as invisible, such as Fabrication's own [minor_mechanics.invisibility_splash_on_inanimates](#invisibility-splash-on-inanimates-new-in-111).
+
+# Utility
+
+## Mods Command
+**Key:** `utility.mods_command`  
+**Server Only**  
+**Requires Fabric API**  
+
+Adds a /mods command listing all mods on the server. Hovering over the mods
+shows their descriptions, clicking on them takes you to their homepage if they
+have one.
+
+If Bukkit is not present, also adds a /plugins command suggesting people use
+/mods instead.
+
+<img src="https://blob.jortage.com/blobs/5/dda/5dda8d1e49285f89a82f0da3fa2ab9bfcdbbd4583273551cf80a25f1fcc6c0c889cccb04cd4097d77cdac575e1b4826ae0d49ea991140c01f93d9686c506c222" alt="Also just a screenshot."/>
+
+## Legacy Command Syntax
+**Key:** `utility.legacy_command_syntax`  
+**Server Only**  
+**Requires Fabric API**  
+
+Allows numeric arguments to /gamemode and /difficulty, re-adds /toggledownfall,
+and allows TitleCase arguments to /summon.
+
+Old habits die hard.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/original/6ed71090d4ddd388.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/small/6ed71090d4ddd388.png"/>
+</a>
+
+## Books Show Enchants
+**Key:** `utility.books_show_enchants`  
+**Client Only**  
+
+Makes enchanted books show the first letter of their enchants in the bottom
+left, cycling through enchants every second.
+
+<img src="https://blob.jortage.com/blobs/6/870/6870e6af35a37322e2b551359599fe04c91a55e2d0a686ab29fbb7e250d1f5ae13a9718a9290933efb9737db949bb58d0491ec58f3753e5bb736c50e235624ab" alt="Another screenshot."/>
+
+## Tools Show Important Enchant
+**Key:** `utility.tools_show_important_enchant`  
+**Client Only**  
+
+Makes tools enchanted with Silk Touch, Fortune, or Riptide show
+the first letter of that enchant in the top left.
+
+Never break an Ender Chest with the wrong tool again.
+
+<img src="https://blob.jortage.com/blobs/5/189/5189cdb22986ef16ce0477061427aa98cf8a1a07ece8d852e3a75ce3d308cecf57f6723370705cd1739aa3a281d690f07fd8ebfe8aa7565768fd09f67c76ca38" alt="Screenshot!!"/>
+
+## Despawning Items Blink (New In 1.1)
+**Key:** `utility.tools_show_important_enchant`  
+**Server & Client (Client Optional)**  
+
+Makes items that are about to despawn blink. The despawn timer is synced from
+the server, so this only works if the server also has it installed, but it means
+that the blinking only happens when it should.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/original/5069be63fd2cccc9.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/small/5069be63fd2cccc9.png"/>
+</a>
+
+# Tweaks
+
+## Creepers Explode When On Fire
+**Key:** `tweaks.creepers_explode_when_on_fire`  
+**Server Only**  
+
+Causes creepers to light their fuses when lit on fire. Just because.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/original/74daded83be254dc.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/small/74daded83be254dc.png"/>
+</a>
+
+## Tridents In Void Return
+**Key:** `tweaks.tridents_in_void_return`  
+**Server Only**  
+
+Makes Loyalty tridents immune to void damage, and causes them to start
+their return timer upon falling into the void.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/original/2fe9895484c36772.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/small/2fe9895484c36772.png"/>
+</a>
+
+## Less Annoying Fire
+**Key:** `tweaks.less_annoying_fire`  
+**Client Only**  
+
+Makes the "on fire" overlay half as tall, and removes it completely if
+you have Fire Resistance.
+
+Especially nice with resource packs like Faithful that have tall fire textures.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/original/c4a8aa5d6e10fd40.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/small/c4a8aa5d6e10fd40.png"/>
+</a>
+
+## Less Restrictive Note Blocks
+**Key:** `tweaks.less_restrictive_note_blocks`  
+**Server & Client (Client Optional)**  
+
+Allows note blocks to play if any block next to them has a nonsolid
+face, instead of only if the block above is air.
+
+On the client, just adjusts the note particle to fly the right direction.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/original/c7c534e1e7fe5b5c.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/small/c7c534e1e7fe5b5c.png"/>
+</a>
+
+## <s>Enchanted Item Long Despawn</s> (Removed In 1.1)
+**Key:** `tweaks.enchanted_item_long_despawn`  
+**Server Only**  
+
+Makes enchanted items despawn after 30 minutes instead of 5.
+
+I will *not* record a 30 minute video.
+
+**Removed in 1.1 in favor of the new item despawn system.**
+
+## Cactus Walk Doesn't Hurt With Boots
+**Key:** `tweaks.cactus_walk_doesnt_hurt_with_boots`  
+**Server Only**  
+
+Makes walking on top of a cactus (not touching the side of one) with
+boots equipped not deal damage.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/original/342924dc570fc2e5.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/small/342924dc570fc2e5.png"/>
+</a>
+
+## Cactus Brush Doesn't Hurt With Chest (New In 1.1)
+**Key:** `tweaks.cactus_brush_doesnt_hurt_with_chest`  
+**Server Only**  
+
+Makes touching the side of a cactus (not walking on top of one) with
+a chestplate equipped not deal damage.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/original/fabb7778f7af46e1.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/small/fabb7778f7af46e1.png"/>
+</a>
+
+## Bush Walk Doesn't Hurt With Armor (New In 1.1)
+**Key:** `tweaks.bush_walk_doesnt_hurt_with_armor`  
+**Server Only**  
+
+Makes walking through berry bushes with leggings and boots
+equipped not deal damage.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/original/6283fffdf88f601e.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/small/6283fffdf88f601e.png"/>
+</a>
+
+
+## Shulker Bullets Despawn On Death
+**Key:** `tweaks.shulker_bullets_despawn_on_death`  
+**Server Only**  
+
+Makes shulker bullets despawn when the shulker that shot them is killed.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/original/ddc6f5a3cb224549.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/small/ddc6f5a3cb224549.png"/>
+</a>
+
+## Arrows Work In Water
+**Key:** `tweaks.arrows_work_in_water`  
+**Server Only**  
+
+Reduces arrow drag in water by a fair bit to make bows useful underwater. Not
+nearly as good as a trident, but usable.
+
+## Reverse Note Block Tuning
+**Key:** `tweaks.reverse_note_block_tuning`  
+**Server Only**  
+
+Sneaking while tuning a note block reduces its pitch rather than increases.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/original/d7af820e55164007.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/small/d7af820e55164007.png"/>
+</a>
+
+## Campfires Place Unlit (New In 1.1.1)
+**Key:** `tweaks.campfires_place_unlit`  
+**Server Only**  
+
+Campfires are unlit when placed and must be lit with a Flint and Steel.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/146/original/a4a95f9fa3a9eaa9.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/146/small/a4a95f9fa3a9eaa9.png"/>
+</a>
+
 # Minor Mechanics
 
 ## Feather Falling V
@@ -314,6 +520,51 @@ Logic: Slime blocks can't stick to glazed terracotta.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/small/69abbcd7e1c44f03.png"/>
 </a>
 
+## Water Fills On Break (New In 1.1.1)
+**Key:** `minor_mechanics.water_fills_on_break`  
+**Server Only**  
+
+Water source blocks fill in broken blocks instead of air if there is
+more water on its north, east, south, west, and top faces than there is
+air on its north, east, south, and west faces. In case of a tie, air
+wins. Makes terraforming lakes and building canals, etc much less
+frustrating.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/179/original/9bbe9e5c0d8fd55b.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/179/small/9bbe9e5c0d8fd55b.png"/>
+</a>
+
+## Invisiblity Splash On Inanimates (New In 1.1.1)
+**Key:** `minor_mechanics.invisibility_splash_on_inanimates`  
+**Server Only**  
+
+Invisibility splash potions affect inanimates (minecarts, arrows, etc)
+making them invisible. They will become visible again if they become wet.
+
+Logic: Invisibility potions coat the outer surface of the object. Living entities
+absorb and eventually eliminate the compound, and when drank it exudes from the
+pores, but inanimate objects do not have metabolisms, so the invisibility hangs
+around indefinitely unless washed off. Don't @ me about skeletons.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/222/original/d813d6e748dfffb1.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/222/small/d813d6e748dfffb1.png"/>
+</a>
+
+## Fire Aspect Is Flint And Steel (New In 1.1.1)
+**Key:** `minor_mechanics.fire_aspect_is_flint_and_steel`  
+**Server Only**  
+
+Right-clicking a block with no action with a Fire Aspect tool
+emulates a click with flint and steel, allowing you to light fires
+and such with a Fire Aspect tool instead of having to carry around
+flint and steel. 
+
+Since it emulates clicking with a Flint and Steel, it's highly compatible.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/147/original/531193fa3bb160c2.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/147/small/531193fa3bb160c2.png"/>
+</a>
+
 # Mechanics
 
 ## Enhanced Moistness
@@ -331,66 +582,16 @@ Touching lava removes wetness.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/449/small/f87e8f077bce45c2.png"/>
 </a>
 
-# Utility
-
-## Mods Command
-**Key:** `utility.mods_command`  
+## Slow Fall Splash On Inanimates (New In 1.1.1)
+**Key:** `mechanics.slowfall_splash_on_inanimates`  
 **Server Only**  
-**Requires Fabric API**  
 
-Adds a /mods command listing all mods on the server. Hovering over the mods
-shows their descriptions, clicking on them takes you to their homepage if they
-have one.
+Slow fall splash potions affect inanimates (minecarts, arrows, etc)
+making them unaffected by gravity. They will become normally affected
+again if they become wet. This is kind of overpowered.
 
-If Bukkit is not present, also adds a /plugins command suggesting people use
-/mods instead.
-
-<img src="https://blob.jortage.com/blobs/5/dda/5dda8d1e49285f89a82f0da3fa2ab9bfcdbbd4583273551cf80a25f1fcc6c0c889cccb04cd4097d77cdac575e1b4826ae0d49ea991140c01f93d9686c506c222" alt="Also just a screenshot."/>
-
-## Legacy Command Syntax
-**Key:** `utility.legacy_command_syntax`  
-**Server Only**  
-**Requires Fabric API**  
-
-Allows numeric arguments to /gamemode and /difficulty, re-adds /toggledownfall,
-and allows TitleCase arguments to /summon.
-
-Old habits die hard.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/original/6ed71090d4ddd388.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/small/6ed71090d4ddd388.png"/>
-</a>
-
-## Books Show Enchants
-**Key:** `utility.books_show_enchants`  
-**Client Only**  
-
-Makes enchanted books show the first letter of their enchants in the bottom
-left, cycling through enchants every second.
-
-<img src="https://blob.jortage.com/blobs/6/870/6870e6af35a37322e2b551359599fe04c91a55e2d0a686ab29fbb7e250d1f5ae13a9718a9290933efb9737db949bb58d0491ec58f3753e5bb736c50e235624ab" alt="Another screenshot."/>
-
-## Tools Show Important Enchant
-**Key:** `utility.tools_show_important_enchant`  
-**Client Only**  
-
-Makes tools enchanted with Silk Touch, Fortune, or Riptide show
-the first letter of that enchant in the top left.
-
-Never break an Ender Chest with the wrong tool again.
-
-<img src="https://blob.jortage.com/blobs/5/189/5189cdb22986ef16ce0477061427aa98cf8a1a07ece8d852e3a75ce3d308cecf57f6723370705cd1739aa3a281d690f07fd8ebfe8aa7565768fd09f67c76ca38" alt="Screenshot!!"/>
-
-## Despawning Items Blink (New In 1.1)
-**Key:** `utility.tools_show_important_enchant`  
-**Server & Client (Client Optional)**  
-
-Makes items that are about to despawn blink. The despawn timer is synced from
-the server, so this only works if the server also has it installed, but it means
-that the blinking only happens when it should.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/original/5069be63fd2cccc9.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/small/5069be63fd2cccc9.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/136/original/3fd0d908b211254f.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/136/small/3fd0d908b211254f.png"/>
 </a>
 
 # Balance
@@ -516,126 +717,6 @@ if mobGriefing is true.
 
 Anvils only take damage when falling from a height rather than randomly
 after being used.
-
-# Tweaks
-
-## Creepers Explode When On Fire
-**Key:** `tweaks.creepers_explode_when_on_fire`  
-**Server Only**  
-
-Causes creepers to light their fuses when lit on fire. Just because.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/original/74daded83be254dc.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/small/74daded83be254dc.png"/>
-</a>
-
-## Tridents In Void Return
-**Key:** `tweaks.tridents_in_void_return`  
-**Server Only**  
-
-Makes Loyalty tridents immune to void damage, and causes them to start
-their return timer upon falling into the void.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/original/2fe9895484c36772.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/small/2fe9895484c36772.png"/>
-</a>
-
-## Less Annoying Fire
-**Key:** `tweaks.less_annoying_fire`  
-**Client Only**  
-
-Makes the "on fire" overlay half as tall, and removes it completely if
-you have Fire Resistance.
-
-Especially nice with resource packs like Faithful that have tall fire textures.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/original/c4a8aa5d6e10fd40.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/small/c4a8aa5d6e10fd40.png"/>
-</a>
-
-## Less Restrictive Note Blocks
-**Key:** `tweaks.less_restrictive_note_blocks`  
-**Server & Client (Client Optional)**  
-
-Allows note blocks to play if any block next to them has a nonsolid
-face, instead of only if the block above is air.
-
-On the client, just adjusts the note particle to fly the right direction.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/original/c7c534e1e7fe5b5c.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/small/c7c534e1e7fe5b5c.png"/>
-</a>
-
-## <s>Enchanted Item Long Despawn</s> (Removed In 1.1)
-**Key:** `tweaks.enchanted_item_long_despawn`  
-**Server Only**  
-
-Makes enchanted items despawn after 30 minutes instead of 5.
-
-I will *not* record a 30 minute video.
-
-**Removed in 1.1 in favor of the new item despawn system.**
-
-## Cactus Walk Doesn't Hurt With Boots
-**Key:** `tweaks.cactus_walk_doesnt_hurt_with_boots`  
-**Server Only**  
-
-Makes walking on top of a cactus (not touching the side of one) with
-boots equipped not deal damage.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/original/342924dc570fc2e5.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/small/342924dc570fc2e5.png"/>
-</a>
-
-## Cactus Brush Doesn't Hurt With Chest (New In 1.1)
-**Key:** `tweaks.cactus_brush_doesnt_hurt_with_chest`  
-**Server Only**  
-
-Makes touching the side of a cactus (not walking on top of one) with
-a chestplate equipped not deal damage.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/original/fabb7778f7af46e1.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/small/fabb7778f7af46e1.png"/>
-</a>
-
-## Bush Walk Doesn't Hurt With Armor (New In 1.1)
-**Key:** `tweaks.bush_walk_doesnt_hurt_with_armor`  
-**Server Only**  
-
-Makes walking through berry bushes with leggings and boots
-equipped not deal damage.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/original/6283fffdf88f601e.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/small/6283fffdf88f601e.png"/>
-</a>
-
-
-## Shulker Bullets Despawn On Death
-**Key:** `tweaks.shulker_bullets_despawn_on_death`  
-**Server Only**  
-
-Makes shulker bullets despawn when the shulker that shot them is killed.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/original/ddc6f5a3cb224549.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/small/ddc6f5a3cb224549.png"/>
-</a>
-
-## Arrows Work In Water
-**Key:** `tweaks.arrows_work_in_water`  
-**Server Only**  
-
-Reduces arrow drag in water by a fair bit to make bows useful underwater. Not
-nearly as good as a trident, but usable.
-
-## Reverse Note Block Tuning
-**Key:** `tweaks.reverse_note_block_tuning`  
-**Server Only**  
-
-Sneaking while tuning a note block reduces its pitch rather than increases.
-
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/original/d7af820e55164007.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/small/d7af820e55164007.png"/>
-</a>
 
 # Weird Tweaks
 
