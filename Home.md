@@ -534,7 +534,7 @@ frustrating.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/179/small/9bbe9e5c0d8fd55b.png"/>
 </a>
 
-## Invisiblity Splash On Inanimates (New In 1.1.1)
+## Invisibility Splash On Inanimates (New In 1.1.1)
 **Key:** `minor_mechanics.invisibility_splash_on_inanimates`  
 **Server Only**  
 
