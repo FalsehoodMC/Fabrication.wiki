@@ -73,7 +73,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Oak Is Apple (New In 1.0.1)](#oak-is-apple-new-in-101)
 - [Situational](#situational)
   * [All Damage Is Fatal (New In 1.0.1)](#all-damage-is-fatal-new-in-101)
-  * [Weapons Accept Silk](#weapons-accept-silk-new-in-112)
+  * [Weapons Accept Silk (New In 1.1.2)](#weapons-accept-silk-new-in-112)
 
 # FAQ
 
