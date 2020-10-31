@@ -16,6 +16,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Use Player List Name In Tag](#use-player-list-name-in-tag)
   * [Better Pause Freezing (New In 1.0.1)](#better-pause-freezing-new-in-101)
   * [Inanimates Can Be Invisible (New In 1.1.1)](#inanimates-can-be-invisible-new-in-111)
+  * [Omniscent Player (New In 1.1.2)](#omniscent-player-new-in-112)
 - [Utility](#utility)
   * [Mods Command](#mods-command)
   * [Legacy Command Syntax](#legacy-command-syntax)
@@ -62,6 +63,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Bedrock-Like Impaling](#bedrock-like-impaling)
   * [Environmentally Friendly Creepers](#environmentally-friendly-creepers)
   * [Anvils Take Damage Only When Falling (New In 1.1)](#anvils-take-damage-only-when-falling-new-in-11)
+  * [Broken Tools Drop Components (New In 1.1.2)](#broken-tools-drop-components-new-in-112)
 - [Weird Tweaks](#weird-tweaks)
   * [Endermen Don't Squeal](#endermen-dont-squeal)
   * [Disable Equip Sound](#disable-equip-sound)
@@ -71,6 +73,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Oak Is Apple (New In 1.0.1)](#oak-is-apple-new-in-101)
 - [Situational](#situational)
   * [All Damage Is Fatal (New In 1.0.1)](#all-damage-is-fatal-new-in-101)
+  * [Weapons Accept Silk](#weapons-accept-silk-new-in-112)
 
 # FAQ
 
@@ -214,6 +217,17 @@ still. In vanilla, the fire would still be animating.
 Makes inanimate entities honor the "invisible" tag sent by the server.
 Does nothing on its own; the server must have something that marks inanimate
 entities as invisible, such as Fabrication's own [minor_mechanics.invisibility_splash_on_inanimates](#invisibility-splash-on-inanimates-new-in-111).
+
+## Omniscent Player (New In 1.1.2)
+**Key:** `fixes.omniscent_player`  
+**Client Only**  
+
+The player render in the inventory follows your cursor, even if it's not
+inside the game window.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/835/original/49b41cdeda6caeae.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/835/small/49b41cdeda6caeae.png"/>
+</a>
 
 # Utility
 
@@ -718,6 +732,30 @@ if mobGriefing is true.
 Anvils only take damage when falling from a height rather than randomly
 after being used.
 
+## Broken Tools Drop Components (New In 1.1.2)
+**Key:** `balance.broken_tools_drop_components`  
+**Server Only**  
+
+Armor and tools drop 75% of their value (minus one nugget) randomly
+distributed between ingots and nuggets, plus a random number of their
+constituent sticks when broken.
+
+Netherite gear drops 75% of its constituent gold and all four of the
+constituent netherite scrap in addition to the diamond value. You don't
+need the fact you broke your netherite tool on accident rubbed in your
+face by the need to find more goddamned debris.
+
+Wood tools drop random planks if they decide to drop planks rather than
+sticks. Maybe you can use that for something... Probably not. (Anyone
+remember boat sawmills?)
+
+Also works with nonplayer entities, where it is affected by their drop
+chance table.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/818/original/8d0d5dc549701aee.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/818/small/8d0d5dc549701aee.png"/>
+</a>
+
 # Weird Tweaks
 
 ## Endermen Don't Squeal
@@ -794,3 +832,12 @@ Any amount of damage done to an entity is unconditionally fatal.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/802/original/de65e3111ff5d19c.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/802/small/de65e3111ff5d19c.png"/>
 </a>
+
+## Weapons Accept Silk (New In 1.1.2)
+**Key:** `situational.weapons_accept_silk`  
+**Server Only**  
+
+Weapons can be enchanted with Silk Touch, and Silk Touch becomes
+incompatible with Looting.
+
+Can be used with datapacks and loot tables (or so I'm told).
