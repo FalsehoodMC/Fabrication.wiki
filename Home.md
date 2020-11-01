@@ -10,6 +10,7 @@ It's specifically designed to work if it's only on the server or only on the cli
     + [tag](#tag)
   * [Profile](#profile)
   * [Item Despawning (New In 1.1)](#item-despawning-new-in-11)
+  * [Config Menu (New In 1.2)](#config-screen-new-in-12)
 - [Fixes](#fixes)
   * [Sync Attacker Yaw](#sync-attacker-yaw)
   * [Furnace Minecart Pushing](#furnace-minecart-pushing)
@@ -17,6 +18,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Better Pause Freezing (New In 1.0.1)](#better-pause-freezing-new-in-101)
   * [Inanimates Can Be Invisible (New In 1.1.1)](#inanimates-can-be-invisible-new-in-111)
   * [Omniscent Player (New In 1.1.2)](#omniscent-player-new-in-112)
+  * [Uncap Menu FPS (New In 1.2)](#uncap-menu-fps-new-in-12)
 - [Utility](#utility)
   * [Mods Command](#mods-command)
   * [Legacy Command Syntax](#legacy-command-syntax)
@@ -154,6 +156,14 @@ are on the item, if the item is cursed, and arbitrary NBT booleans.
 See the [default config](https://github.com/unascribed/Fabrication/blob/trunk/src/main/resources/default_item_despawn_config.ini)
 for more details.
 
+## Config Menu (New In 1.2)
+If you have ModMenu installed, you can access a menu to change all of 
+Fabrication's settings.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/original/cdc0d71d90a497b4.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
+</a>
+
 # Fixes
 
 ## Sync Attacker Yaw
@@ -168,7 +178,7 @@ Fixes [MC-26678](https://bugs.mojang.com/browse/MC-26678), which is closed as Wo
 
 Needed on both client and server, but doesn't break vanilla clients.
 
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/original/cdc0d71d90a497b4.mp4">
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/531/571/small/a3bd371a57b69c81.png">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
 </a>
 
@@ -228,6 +238,16 @@ inside the game window.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/835/original/49b41cdeda6caeae.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/835/small/49b41cdeda6caeae.png"/>
 </a>
+
+## Uncap Menu FPS (New In 1.2)
+**Key:** `fixes.uncap_menu_fps`  
+**Client Only**  
+
+Removes the hardcoded 60 FPS cap in menu screens, instead using whatever you
+have the framerate cap set to.
+
+Primarily added because in prior versions the cap was 30 FPS and I thought it
+still was. Maybe this is nice if you have a 144Hz display?
 
 # Utility
 
