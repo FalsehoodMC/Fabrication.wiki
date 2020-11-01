@@ -10,7 +10,7 @@ It's specifically designed to work if it's only on the server or only on the cli
     + [tag](#tag)
   * [Profile](#profile)
   * [Item Despawning (New In 1.1)](#item-despawning-new-in-11)
-  * [Config Menu (New In 1.2)](#config-screen-new-in-12)
+  * [Config Menu (New In 1.2)](#config-menu-new-in-12)
 - [Fixes](#fixes)
   * [Sync Attacker Yaw](#sync-attacker-yaw)
   * [Furnace Minecart Pushing](#furnace-minecart-pushing)
