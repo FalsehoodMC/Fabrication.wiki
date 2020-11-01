@@ -178,7 +178,7 @@ Fixes [MC-26678](https://bugs.mojang.com/browse/MC-26678), which is closed as Wo
 
 Needed on both client and server, but doesn't break vanilla clients.
 
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png">
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/original/cdc0d71d90a497b4.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
 </a>
 
