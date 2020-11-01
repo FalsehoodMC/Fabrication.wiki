@@ -160,8 +160,8 @@ for more details.
 If you have ModMenu installed, you can access a menu to change all of 
 Fabrication's settings.
 
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/original/cdc0d71d90a497b4.mp4">
-<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/531/571/original/a3bd371a57b69c81.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/531/571/small/a3bd371a57b69c81.png"/>
 </a>
 
 # Fixes
@@ -178,7 +178,7 @@ Fixes [MC-26678](https://bugs.mojang.com/browse/MC-26678), which is closed as Wo
 
 Needed on both client and server, but doesn't break vanilla clients.
 
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/531/571/small/a3bd371a57b69c81.png">
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
 </a>
 
