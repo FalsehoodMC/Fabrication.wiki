@@ -7,7 +7,6 @@ It's specifically designed to work if it's only on the server or only on the cli
 - [General](#general)
   * [/fabrication command](#fabrication-command)
     + [config](#config)
-    + [tag](#tag)
   * [Profile](#profile)
   * [Item Despawning (New In 1.1)](#item-despawning-new-in-11)
   * [Config Menu (New In 1.2)](#config-menu-new-in-12)
@@ -19,12 +18,15 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Inanimates Can Be Invisible (New In 1.1.1)](#inanimates-can-be-invisible-new-in-111)
   * [Omniscent Player (New In 1.1.2)](#omniscent-player-new-in-112)
   * [Uncap Menu FPS (New In 1.2)](#uncap-menu-fps-new-in-12)
+  * [Adventure Tags In Survival (New In 1.2.1)](#adventure-tags-in-survival-new-in-121)
 - [Utility](#utility)
   * [Mods Command](#mods-command)
   * [Legacy Command Syntax](#legacy-command-syntax)
   * [Books Show Enchants](#books-show-enchants)
   * [Tools Show Important Enchant](#tools-show-important-enchant)
   * [Despawning Items Blink (New In 1.1)](#despawning-items-blink-new-in-11)
+  * [Taggable Players](#taggable-players)
+  * [CanHit (New In 1.2.1)](#canhit-new-in-121)
 - [Tweaks](#tweaks)
   * [Creepers Explode When On Fire](#creepers-explode-when-on-fire)
   * [Tridents In Void Return](#tridents-in-void-return)
@@ -38,6 +40,8 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Arrows Work In Water](#arrows-work-in-water)
   * [Reverse Note Block Tuning](#reverse-note-block-tuning)
   * [Campfires Place Unlit (New In 1.1.1)](#campfires-place-unlit-new-in-111)
+  * [Rainbow Experience (New In 1.2.1)](#rainbow-experience-new-in-121)
+  * [Long Level Up Sound At 30 (New In 1.2.1)](#long-level-up-sound-at-30-new-in-121)
 - [Minor Mechanics](#minor-mechanics)
   * [Feather Falling V](#feather-falling-v)
   * [Furnace Minecart Accepts Any Fuel](#furnace-minecart-accepts-any-fuel)
@@ -66,10 +70,12 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Environmentally Friendly Creepers](#environmentally-friendly-creepers)
   * [Anvils Take Damage Only When Falling (New In 1.1)](#anvils-take-damage-only-when-falling-new-in-11)
   * [Broken Tools Drop Components (New In 1.1.2)](#broken-tools-drop-components-new-in-112)
+  * [Drop More Experience On Death (New In 1.2.1)](#drop-more-experience-on-death-new-in-121)
 - [Weird Tweaks](#weird-tweaks)
   * [Endermen Don't Squeal](#endermen-dont-squeal)
   * [Disable Equip Sound](#disable-equip-sound)
   * [Repelling Void](#repelling-void)
+  * [Drop Experience With keepInventory (New In 1.2.1)](#drop-experience-with-keepinventory-new-in-121)
 - [Pedantry](#pedantry)
   * [TNT Is Dynamite (New In 1.0.1)](#tnt-is-dynamite-new-in-101)
   * [Oak Is Apple (New In 1.0.1)](#oak-is-apple-new-in-101)
@@ -106,28 +112,6 @@ Examples:
 /fabrication config get fixes.sync_attacker_yaw
 /fabrication config set tweaks.creepers_explode_when_on_fire true
 /fabrication config reload
-```
-
-### tag
-Allows you to assign or unassign various "tags" from players.
-
-Current valid tags:
-* **invisible_to_mobs** - The player cannot be targeted by mobs at all. Sorta like Apathetic Mobs.
-* **no_hunger** - The player never loses food, and when they eat food it instead heals them directly. Sorta like Hunger Strike.
-* **fireproof** - The player cannot take fire damage.
-* **can_breathe_water** - The player does not lose air while underwater.
-* **permanent_dolphins_grace** - The player always has Dolphin's Grace.
-* **permanent_conduit_power** - The player always has Conduit Power.
-* **scares_creepers** - (New In 1.1) The player scares creepers.
-* **no_phantoms** - (New In 1.1) The player cannot have phantoms spawn on them.
-
-Examples:
-```
-/fabrication tag add fireproof
-/fabrication tag add invisible_to_mobs Bob
-/fabrication tag remove permanent_dolphins_grace NotADolphin
-/fabrication tag clear @a
-/fabrication tag get
 ```
 
 ## Profile
@@ -249,6 +233,17 @@ have the framerate cap set to.
 Primarily added because in prior versions the cap was 30 FPS and I thought it
 still was. Maybe this is nice if you have a 144Hz display?
 
+## Adventure Tags In Survival (New In 1.2.1)
+**Key:** `fixes.uncap_menu_fps`  
+**Server & Client (Client Optional)**  
+
+Makes the CanDestroy and CanPlaceOn tags be honored in survival mode
+instead of just adventure mode.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/534/796/original/09d05c68fa40b885.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/534/796/small/09d05c68fa40b885.png"/>
+</a>
+
 # Utility
 
 ## Mods Command
@@ -310,6 +305,42 @@ that the blinking only happens when it should.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/original/5069be63fd2cccc9.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/small/5069be63fd2cccc9.png"/>
 </a>
+
+## Taggable Players
+**Key:** `utility.taggable_players` (`general.taggable_players` prior to v1.2.1)  
+**Server Only**  
+
+Allows you to assign or unassign various "tags" from players via `/fabrication tag`.
+
+Valid tags:
+* **invisible_to_mobs** - The player cannot be targeted by mobs at all. Sorta like Apathetic Mobs.
+* **no_hunger** - The player never loses food, and when they eat food it instead heals them directly. Sorta like Hunger Strike.
+* **fireproof** - The player cannot take fire damage.
+* **can_breathe_water** - The player does not lose air while underwater.
+* **permanent_dolphins_grace** - The player always has Dolphin's Grace.
+* **permanent_conduit_power** - The player always has Conduit Power.
+* **scares_creepers** - (New In 1.1) The player scares creepers.
+* **no_phantoms** - (New In 1.1) The player cannot have phantoms spawn on them.
+
+## CanHit (New In 1.2.1)
+**Key:** `utility.canhit`  
+**Server & Client (Client Optional)**  
+
+Adds a new CanHit tag that affects melee attacks, bows, crossbows, and tridents.
+Also works on arrows and fireworks, in which case the restrictions will be AND'd
+with the restrictions of the bow or crossbow doing the firing.
+
+The tag must be a list of strings, which may contain UUIDs that match a specific
+entity or an entity type ID optionally prefixed with a ! to invert the match.
+
+If installed on the client, adds hit information to the tooltip. You can hide
+this information by creating an NBT byte set to 1 called "HideCanHit".
+
+For example, a sword that can only hit spiders: `/give @p diamond_sword{CanHit:["spider"]}`
+
+A sword that can hit anything but creepers: `/give @p diamond_sword{CanHit:["!creeper"]}`
+
+<img src="https://blob.jortage.com/blobs/0/159/01594adf4668e30b0ccdad57b5e25081458b2ce054eb360ff8bd8761045b64e15d4cfa1e83825cc218c0422c05c806c1b7c9e1c2dbe2a19abf0df5985139ca91" alt="The opposite of Bane of Arthropods"/>
 
 # Tweaks
 
@@ -439,6 +470,24 @@ Campfires are unlit when placed and must be lit with a Flint and Steel.
 
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/146/original/a4a95f9fa3a9eaa9.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/146/small/a4a95f9fa3a9eaa9.png"/>
+</a>
+
+## Rainbow Experience (New In 1.2.1)
+**Key:** `tweaks.rainbow_experience`  
+**Client Only**  
+
+Makes experience random colors instead of just lime green.
+
+<img src="https://blob.jortage.com/blobs/0/ac6/0ac63d479ba5063587d86073f712efebba30c101e4285c1e318d794225a04c1333b697ad72ca98791ae98799cd6d076adee2286eb0844c5268d0e2893e21e292" alt="Creeper Birthday Party now activated"/>
+
+## Long Level Up Sound At 30 (New In 1.2.1)
+**Key:** `tweaks.long_levelup_sound_at_30`  
+**Client Only**  
+
+Plays the old longer level up sound when you reach level 30.
+
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/535/055/original/90cd71ed01de6379.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/535/055/small/90cd71ed01de6379.png"/>
 </a>
 
 # Minor Mechanics
@@ -776,6 +825,12 @@ chance table.
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/818/small/8d0d5dc549701aee.png"/>
 </a>
 
+## Drop More Experience On Death (New In 1.2.1)
+**Key:** `balance.drop_more_exp_on_death`  
+**Server Only**  
+
+Players drop 80% of their experience when dying instead of basically nothing.
+
 # Weird Tweaks
 
 ## Endermen Don't Squeal
@@ -815,6 +870,14 @@ were on the ground and deals 6 hearts of damage.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/original/37944dd5117683a0.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/small/37944dd5117683a0.png"/>
 </a>
+
+## Drop Experience With keepInventory (New In 1.2.1)
+**Key:** `weird_tweaks.drop_exp_with_keepinventory`  
+**Server Only**  
+
+If keepInventory is enabled, players still drop their experience when
+dying, but do so losslessly. Incents returning to where you died even
+when keepInventory is enabled.
 
 # Pedantry
 ## TNT Is Dynamite (New In 1.0.1)
