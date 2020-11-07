@@ -69,7 +69,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Bedrock-Like Impaling](#bedrock-like-impaling)
   * [Environmentally Friendly Creepers](#environmentally-friendly-creepers)
   * [Anvils Take Damage Only When Falling (New In 1.1)](#anvils-take-damage-only-when-falling-new-in-11)
-  * [Broken Tools Drop Components (New In 1.1.2, Improved In 1.2.2)](#broken-tools-drop-components-new-in-112)
+  * [Broken Gear Drops Components (New In 1.1.2, Improved In 1.2.2)](#broken-gear-drops-components-new-in-112)
   * [Drop More Experience On Death (New In 1.2.1)](#drop-more-experience-on-death-new-in-121)
 - [Weird Tweaks](#weird-tweaks)
   * [Endermen Don't Squeal](#endermen-dont-squeal)
