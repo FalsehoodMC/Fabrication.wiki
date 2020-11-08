@@ -245,6 +245,8 @@ limitations. In English: Makes cacti not break themselves if a block
 is placed next to them. They will still break if they *grow* into such
 a space, so cactus randomizers and cactus farms still work.
 
+<img src="https://blob.jortage.com/blobs/5/33a/533a41317d03cd0e4c4e8875ba9dc1f34af4c5c0c970501072e4b568c28c1442d8502be5928717f447abfd509ea6c8337317bf458489ee3a04d0c89656fdaa2f" alt="The Cube of Pain"/>
+
 # Utility
 
 ## Mods Command
