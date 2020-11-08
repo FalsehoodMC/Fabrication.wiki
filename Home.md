@@ -42,6 +42,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Campfires Place Unlit (New In 1.1.1)](#campfires-place-unlit-new-in-111)
   * [Rainbow Experience (New In 1.2.1)](#rainbow-experience-new-in-121)
   * [Long Level Up Sound At 30 (New In 1.2.1)](#long-level-up-sound-at-30-new-in-121)
+  * [Stable Cacti (New In 1.2.3)](#stable-cacti-new-in-123)
 - [Minor Mechanics](#minor-mechanics)
   * [Feather Falling V](#feather-falling-v)
   * [Furnace Minecart Accepts Any Fuel](#furnace-minecart-accepts-any-fuel)
@@ -52,6 +53,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Exact Note Block Tuning](#exact-note-block-tuning)
   * [Note Block Notes](#note-block-notes)
   * [Spiders Can't Climb Glazed Terracotta (New In 1.0.2)](#spiders-cant-climb-glazed-terracotta-new-in-102)
+  * [Spiders Can't Climb While Wet (New In 1.2.3)](#spiders-cant-climb-while-wet-new-in-123)
   * [Water Fills On Break (New In 1.1.1)](#water-fills-on-break-new-in-111)
   * [Invisiblity Splash On Inanimates (New In 1.1.1)](#invisibility-splash-on-inanimates-new-in-111)
   * [Fire Aspect Is Flint And Steel (New In 1.1.1)](#fire-aspect-is-flint-and-steel-new-in-111)
@@ -233,6 +235,15 @@ instead of just adventure mode.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/534/796/original/09d05c68fa40b885.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/534/796/small/09d05c68fa40b885.png"/>
 </a>
+
+## Stable Cacti (New In 1.2.3)
+**Key:** `fixes.stable_cacti`  
+**Server & Client (Client Optional)**  
+
+Fixes cactuses being made of Explodium due to long-since-fixed engine
+limitations. In English: Makes cacti not break themselves if a block
+is placed next to them. They will still break if they *grow* into such
+a space, so cactus randomizers and cactus farms still work.
 
 # Utility
 
@@ -607,6 +618,15 @@ Logic: Slime blocks can't stick to glazed terracotta.
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/original/69abbcd7e1c44f03.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/small/69abbcd7e1c44f03.png"/>
 </a>
+
+## Spiders Can't Climb While Wet (New In 1.2.3)
+**Key:** `minor_mechanics.spiders_cant_climb_while_wet`  
+**Server Only**  
+**Not Enabled By Any Profile (i.e. not endorsed)**  
+
+Makes spiders unable to climb while wet. Basically a more overpowered and more-likely-to-break-things version of the above.
+
+Interacts with Enhanced Moistness.
 
 ## Water Fills On Break (New In 1.1.1)
 **Key:** `minor_mechanics.water_fills_on_break`  
