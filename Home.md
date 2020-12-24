@@ -90,6 +90,8 @@ It's specifically designed to work if it's only on the server or only on the cli
 ## Forge port?
 No.
 
+A way to run Fabrication under Forge will be released soon, but it's not a Forge *port*, per se.
+
 ## Can you add X?
 Probably! Open an [issue](https://github.com/unascribed/Fabrication/issues).
 
