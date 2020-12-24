@@ -104,7 +104,7 @@ Demonstration videos. Click on them.
 # General
 
 ## /fabrication command
-**Requires Fabric API**  
+**Requires Fabric API or Forge**  
 
 Fabrication adds the cleverly named /fabrication command, with the following subcommands:
 
@@ -268,7 +268,7 @@ If Bukkit is not present, also adds a /plugins command suggesting people use
 ## Legacy Command Syntax
 **Key:** `utility.legacy_command_syntax`  
 **Server Only**  
-**Requires Fabric API**  
+**Requires Fabric API or Forge**  
 
 Allows numeric arguments to /gamemode and /difficulty, re-adds /toggledownfall,
 and allows TitleCase arguments to /summon.
