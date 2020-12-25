@@ -970,7 +970,7 @@ with pasta sauce *today*! HAYO!
 Back in Survival Test, likely in the interest of keeping a consistent pixel
 density in the world, block drops were drawn with an 8x8 portion of the block
 texture. This didn't always work well back then, and rather than fix things up
-and design textures with it in mind, it was simply removed.
+and design textures with it in mind, it was simply removed. <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/105/439/549/214/351/146/original/645ec549ca734c85.mp4">Here's a Survival Test video, so you can see what I'm talking about.</a>
 
 This option uses a whitelist in `config/fabrication/classic_block_drops.ini` to
 emulate the old behavior, and for anything not whitelisted, uses mipmapped
@@ -985,7 +985,7 @@ This looks pretty neat.
 **Client Only**  
 
 Back in Survival Test, drops blinked white to make them stand out more. This is
-an implementation of that.
+an implementation of that. <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/105/439/549/214/351/146/original/645ec549ca734c85.mp4">Here's a Survival Test video, so you can see what I'm talking about.</a>
 
 <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/105/438/876/786/329/654/original/33fa914541bb4e99.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/105/438/876/786/329/654/small/33fa914541bb4e99.png"/>
