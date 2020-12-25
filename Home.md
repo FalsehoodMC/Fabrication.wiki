@@ -951,7 +951,7 @@ This looks pretty neat.
 Back in Survival Test, drops blinked white to make them stand out more. This is
 an implementation of that.
 
-<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/original/37944dd5117683a0.mp4">
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/105/438/876/786/329/654/original/33fa914541bb4e99.mp4">
 <img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/105/438/876/786/329/654/small/33fa914541bb4e99.png"/>
 </a>
 
