@@ -78,6 +78,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Disable Equip Sound](#disable-equip-sound)
   * [Repelling Void](#repelling-void)
   * [Drop Experience With keepInventory (New In 1.2.1)](#drop-experience-with-keepinventory-new-in-121)
+  * [Gold Tools Useful In Nether (New In 1.2.4)](#gold-tools-useful-in-nether-new-in-124)
   * [Photoallergic Creepers (New In 1.2.4)](#photoallergic-creepers-new-in-124)
   * [Photoresistant Mobs (New In 1.2.4)](#photoresistant-mobs-new-in-124)
 - [What's Old Is New Again (New In 1.2.4)](#whats-old-is-new-again-new-in-124)
@@ -904,6 +905,23 @@ were on the ground and deals 6 hearts of damage.
 If keepInventory is enabled, players still drop their experience when
 dying, but do so losslessly. Incents returning to where you died even
 when keepInventory is enabled.
+
+## Gold Tools Useful In Nether (New In 1.2.4)
+**Key:** `weird_tweaks.gold_tools_useful_in_nether`  
+**Server Only**  
+
+Makes breaking nether blocks deal 50x damage to non-golden and
+non-netherite tools, and makes golden tools take 1/50th the damage
+when breaking the same blocks, bringing their durability just above
+diamond. Relevant tags:
+- fabrication:nether_blocks
+- fabrication:nether_blocks_only_in_nether
+- fabrication:gold_tools
+- fabrication:nether_tools
+
+On client, adjusts gold tool tooltips to show fractional damage.
+
+Inspired by a joke video.
 
 ## Photoallergic Creepers (New In 1.2.4)
 **Key:** `weird_tweaks.photoallergic_creepers`  
