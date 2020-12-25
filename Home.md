@@ -906,7 +906,7 @@ when keepInventory is enabled.
 # What's Old Is New Again (New In 1.2.4)
 
 ## Block Logo
-**Key:** `woina.block_logo`
+**Key:** `woina.block_logo`  
 **Client Only**  
 
 Resurrects the Beta 1.2-era animated falling block logo. Because it looked
@@ -919,7 +919,7 @@ and `config/fabrication/block_logo.ini`.
 <img src="https://blob.jortage.com/blobs/e/102/e102523275558ce53a0a08a39265bbd9c964e5484e910190f520b7a900a99b50751c724ed2ab73453952fd3db7db417ed13508d38f920b6766f490416161935f"/>
 
 ## Old Lava
-**Key:** `woina.old_lava`
+**Key:** `woina.old_lava`  
 **Client Only**  
 
 Resurrects the old procedural lava texture from 1.4. Replace your molten cheese
@@ -928,7 +928,7 @@ with pasta sauce *today*! HAYO!
 <img src="https://blob.jortage.com/blobs/7/b3b/7b3b1780f2e28004e3d025a9774a3de912894ce9b4da794c89b549530e46fd5744248c2f2cf400135a767ab5e074139c9ed8519231b489da485b591fdebaa504"/>
 
 ## Classic Block Drops
-**Key:** `woina.classic_block_drops`
+**Key:** `woina.classic_block_drops`  
 **Client Only**  
 
 Back in Survival Test, likely in the interest of keeping a consistent pixel
@@ -945,7 +945,7 @@ This looks pretty neat.
 <img src="https://blob.jortage.com/blobs/f/f5e/ff5ef169aac74010bf36d2f34a9554d8cb277338c26c802d96039d4952caa23b31b7f6db22d569854a8d608f4b7d4f1b20d13f9b4717b5675d6de96bb20e1a50"/>
 
 ## Blinking Drops
-**Key:** `woina.blinking_drops`
+**Key:** `woina.blinking_drops`  
 **Client Only**  
 
 Back in Survival Test, drops blinked white to make them stand out more. This is
