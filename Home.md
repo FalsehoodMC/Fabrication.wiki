@@ -1,4 +1,4 @@
-Welcome to Fabrication, which is what happens when you give Una free Mixins that aren't discouraged.
+Welcome to Fabrication, a huge collection of random tweaks.
 
 It's specifically designed to work if it's only on the server or only on the client.
 
@@ -78,6 +78,8 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Disable Equip Sound](#disable-equip-sound)
   * [Repelling Void](#repelling-void)
   * [Drop Experience With keepInventory (New In 1.2.1)](#drop-experience-with-keepinventory-new-in-121)
+  * [Photoallergic Creepers (New In 1.2.4)](#photoallergic-creepers-new-in-124)
+  * [Photoresistant Mobs (New In 1.2.4)](#photoresistant-mobs-new-in-124)
 - [What's Old Is New Again (New In 1.2.4)](#whats-old-is-new-again-new-in-124)
   * [Block Logo](#block-logo)
   * [Old Lava](#old-lava)
@@ -902,6 +904,22 @@ were on the ground and deals 6 hearts of damage.
 If keepInventory is enabled, players still drop their experience when
 dying, but do so losslessly. Incents returning to where you died even
 when keepInventory is enabled.
+
+## Photoallergic Creepers (New In 1.2.4)
+**Key:** `weird_tweaks.photoallergic_creepers`  
+**Not Enabled in Vienna Profile (i.e. not endorsed)**  
+**Server Only**  
+
+Creepers burn in sunlight. Very dangerous in combination with Creepers Explode
+When On Fire.
+
+## Photoresistant Mobs (New In 1.2.4)
+**Key:** `weird_tweaks.photoresistant_mobs`  
+**Not Enabled in Vienna Profile (i.e. not endorsed)**  
+**Server Only**  
+
+Mobs don't burn in sunlight. Conflicts with Photoallergic Creepers; this option
+takes precedence.
 
 # What's Old Is New Again (New In 1.2.4)
 
