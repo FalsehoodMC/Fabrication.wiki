@@ -147,7 +147,9 @@ All current profiles:
 If you have ModMenu installed, you can access a menu to change all of 
 Fabrication's settings.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/531/571/original/a3bd371a57b69c81.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/531/571/small/a3bd371a57b69c81.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/531/571/original/a3bd371a57b69c81.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/531/571/small/a3bd371a57b69c81.png"/>
+</a>
 
 # Fixes
 
@@ -163,7 +165,9 @@ Fixes [MC-26678](https://bugs.mojang.com/browse/MC-26678), which is closed as Wo
 
 Needed on both client and server, but doesn't break vanilla clients.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/original/cdc0d71d90a497b4.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/original/cdc0d71d90a497b4.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/364/small/cdc0d71d90a497b4.png"/>
+</a>
 
 ## Furnace Minecart Pushing
 **Key:** `fixes.furnace_minecart_pushing`  
@@ -179,7 +183,9 @@ multiple methods in the furnace minecart entity. If you have another
 mod that changes furnace minecarts (wow!) then you'll need to disable
 this.</i>
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/405/original/d68bb9b4f7dbe58a.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/405/small/d68bb9b4f7dbe58a.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/405/original/d68bb9b4f7dbe58a.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/405/small/d68bb9b4f7dbe58a.png"/>
+</a>
 
 ## Use Player List Name In Tag
 **Key:** `fixes.use_player_list_name_in_tag`  
@@ -216,7 +222,9 @@ entities as invisible, such as Fabrication's own [minor_mechanics.invisibility_s
 The player render in the inventory follows your cursor, even if it's not
 inside the game window.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/835/original/49b41cdeda6caeae.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/835/small/49b41cdeda6caeae.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/835/original/49b41cdeda6caeae.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/835/small/49b41cdeda6caeae.png"/>
+</a>
 
 ## Uncap Menu FPS (New In 1.2)
 **Key:** `fixes.uncap_menu_fps`  
@@ -235,7 +243,9 @@ still was. Maybe this is nice if you have a 144Hz display?
 Makes the CanDestroy and CanPlaceOn tags be honored in survival mode
 instead of just adventure mode.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/534/796/original/09d05c68fa40b885.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/534/796/small/09d05c68fa40b885.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/534/796/original/09d05c68fa40b885.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/534/796/small/09d05c68fa40b885.png"/>
+</a>
 
 ## Stable Cacti (New In 1.2.3)
 **Key:** `fixes.stable_cacti`  
@@ -283,7 +293,9 @@ and allows TitleCase arguments to /summon.
 
 Old habits die hard.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/original/6ed71090d4ddd388.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/small/6ed71090d4ddd388.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/original/6ed71090d4ddd388.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/474/small/6ed71090d4ddd388.png"/>
+</a>
 
 ## Books Show Enchants
 **Key:** `utility.books_show_enchants`  
@@ -313,7 +325,9 @@ Makes items that are about to despawn blink. The despawn timer is synced from
 the server, so this only works if the server also has it installed, but it means
 that the blinking only happens when it should.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/original/5069be63fd2cccc9.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/small/5069be63fd2cccc9.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/original/5069be63fd2cccc9.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/019/small/5069be63fd2cccc9.png"/>
+</a>
 
 ## Taggable Players
 **Key:** `utility.taggable_players` (`general.taggable_players` prior to v1.2.1)  
@@ -385,7 +399,9 @@ ignores all restrictions.
 
 Causes creepers to light their fuses when lit on fire. Just because.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/original/74daded83be254dc.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/small/74daded83be254dc.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/original/74daded83be254dc.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/502/small/74daded83be254dc.png"/>
+</a>
 
 ## Tridents In Void Return
 **Key:** `tweaks.tridents_in_void_return`  
@@ -394,7 +410,9 @@ Causes creepers to light their fuses when lit on fire. Just because.
 Makes Loyalty tridents immune to void damage, and causes them to start
 their return timer upon falling into the void.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/original/2fe9895484c36772.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/small/2fe9895484c36772.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/original/2fe9895484c36772.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/504/small/2fe9895484c36772.png"/>
+</a>
 
 ## Less Annoying Fire
 **Key:** `tweaks.less_annoying_fire`  
@@ -405,7 +423,9 @@ you have Fire Resistance.
 
 Especially nice with resource packs like Faithful that have tall fire textures.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/original/c4a8aa5d6e10fd40.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/small/c4a8aa5d6e10fd40.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/original/c4a8aa5d6e10fd40.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/512/small/c4a8aa5d6e10fd40.png"/>
+</a>
 
 ## Less Restrictive Note Blocks
 **Key:** `tweaks.less_restrictive_note_blocks`  
@@ -416,7 +436,9 @@ face, instead of only if the block above is air.
 
 On the client, just adjusts the note particle to fly the right direction.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/original/c7c534e1e7fe5b5c.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/small/c7c534e1e7fe5b5c.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/original/c7c534e1e7fe5b5c.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/504/950/small/c7c534e1e7fe5b5c.png"/>
+</a>
 
 ## <s>Enchanted Item Long Despawn</s> (Removed In 1.1)
 **Key:** `tweaks.enchanted_item_long_despawn`  
@@ -435,7 +457,9 @@ I will *not* record a 30 minute video.
 Makes walking on top of a cactus (not touching the side of one) with
 boots equipped not deal damage.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/original/342924dc570fc2e5.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/small/342924dc570fc2e5.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/original/342924dc570fc2e5.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/137/small/342924dc570fc2e5.png"/>
+</a>
 
 ## Cactus Brush Doesn't Hurt With Chest (New In 1.1)
 **Key:** `tweaks.cactus_brush_doesnt_hurt_with_chest`  
@@ -444,7 +468,9 @@ boots equipped not deal damage.
 Makes touching the side of a cactus (not walking on top of one) with
 a chestplate equipped not deal damage.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/original/fabb7778f7af46e1.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/small/fabb7778f7af46e1.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/original/fabb7778f7af46e1.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/177/small/fabb7778f7af46e1.png"/>
+</a>
 
 ## Bush Walk Doesn't Hurt With Armor (New In 1.1)
 **Key:** `tweaks.bush_walk_doesnt_hurt_with_armor`  
@@ -453,7 +479,9 @@ a chestplate equipped not deal damage.
 Makes walking through berry bushes with leggings and boots
 equipped not deal damage.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/original/6283fffdf88f601e.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/small/6283fffdf88f601e.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/original/6283fffdf88f601e.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/517/210/small/6283fffdf88f601e.png"/>
+</a>
 
 
 ## Shulker Bullets Despawn On Death
@@ -462,7 +490,9 @@ equipped not deal damage.
 
 Makes shulker bullets despawn when the shulker that shot them is killed.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/original/ddc6f5a3cb224549.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/small/ddc6f5a3cb224549.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/original/ddc6f5a3cb224549.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/538/small/ddc6f5a3cb224549.png"/>
+</a>
 
 ## Arrows Work In Water
 **Key:** `tweaks.arrows_work_in_water`  
@@ -477,7 +507,9 @@ nearly as good as a trident, but usable.
 
 Sneaking while tuning a note block reduces its pitch rather than increases.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/original/d7af820e55164007.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/small/d7af820e55164007.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/original/d7af820e55164007.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/540/small/d7af820e55164007.png"/>
+</a>
 
 ## Campfires Place Unlit (New In 1.1.1)
 **Key:** `tweaks.campfires_place_unlit`  
@@ -485,7 +517,9 @@ Sneaking while tuning a note block reduces its pitch rather than increases.
 
 Campfires are unlit when placed and must be lit with a Flint and Steel.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/146/original/a4a95f9fa3a9eaa9.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/146/small/a4a95f9fa3a9eaa9.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/146/original/a4a95f9fa3a9eaa9.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/146/small/a4a95f9fa3a9eaa9.png"/>
+</a>
 
 ## Rainbow Experience (New In 1.2.1)
 **Key:** `tweaks.rainbow_experience`  
@@ -501,7 +535,9 @@ Makes experience random colors instead of just lime green.
 
 Plays the old longer level up sound when you reach level 30.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/535/055/original/90cd71ed01de6379.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/535/055/small/90cd71ed01de6379.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/535/055/original/90cd71ed01de6379.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/535/055/small/90cd71ed01de6379.png"/>
+</a>
 
 # Minor Mechanics
 
@@ -514,7 +550,9 @@ Optionally does damage to the boots.
 
 If present on the client, makes the enchantment available in the Creative menu.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/407/original/963bd80217d76884.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/407/small/963bd80217d76884.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/407/original/963bd80217d76884.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/407/small/963bd80217d76884.png"/>
+</a>
 
 ## Furnace Minecart Accepts Any Fuel
 **Key:** `minor_mechanics.furnace_minecart_any_fuel`  
@@ -528,7 +566,9 @@ multiple methods in the furnace minecart entity. If you have another
 mod that changes furnace minecarts (wow!) then you'll need to disable
 this.</i>
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/426/original/266ee6e853759936.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/426/small/266ee6e853759936.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/426/original/266ee6e853759936.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/426/small/266ee6e853759936.png"/>
+</a>
 
 ## InfiBows
 **Key:** `minor_mechanics.infibows`  
@@ -538,7 +578,9 @@ Makes Infinity bows not require an arrow in your inventory to fire.
 
 If not present on client, firing bows with no arrows is a bit janky.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/417/original/1f9a0b1a5806d530.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/417/small/1f9a0b1a5806d530.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/417/original/1f9a0b1a5806d530.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/417/small/1f9a0b1a5806d530.png"/>
+</a>
 
 ## Note Blocks Play On Landing
 **Key:** `minor_mechanics.note_blocks_play_on_landing`  
@@ -547,7 +589,9 @@ If not present on client, firing bows with no arrows is a bit janky.
 Makes note blocks play when landed on. The higher the entity fell, the louder the note will be.
 Also triggers Observers.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/422/original/b8a12995a027fb99.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/422/small/b8a12995a027fb99.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/422/original/b8a12995a027fb99.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/422/small/b8a12995a027fb99.png"/>
+</a>
 
 ## Fire Protection On Any Item
 **Key:** `minor_mechanics.fire_protection_on_any_item`  
@@ -555,7 +599,9 @@ Also triggers Observers.
 
 Fire Protection can be applied to any enchantable item, and makes the item immune to fire and lava damage.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/037/original/9ac352cd52113aa9.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/037/small/9ac352cd52113aa9.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/037/original/9ac352cd52113aa9.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/037/small/9ac352cd52113aa9.png"/>
+</a>
 
 ## Observers See Entities
 **Key:** `minor_mechanics.observers_see_entities`  
@@ -567,7 +613,9 @@ contraptions.
 
 Not as laggy as it sounds.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/433/original/646102da536f77bd.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/433/small/646102da536f77bd.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/433/original/646102da536f77bd.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/433/small/646102da536f77bd.png"/>
+</a>
 
 ## Exact Note Block Tuning
 **Key:** `minor_mechanics.exact_note_block_tuning`  
@@ -576,7 +624,9 @@ Not as laggy as it sounds.
 Right-clicking a note block with a stack of sticks sets its pitch to the
 size of the stack minus one.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/457/original/4bf3cc447c5bb8d2.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/457/small/4bf3cc447c5bb8d2.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/457/original/4bf3cc447c5bb8d2.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/457/small/4bf3cc447c5bb8d2.png"/>
+</a>
 
 ## Note Block Notes
 **Key:** `minor_mechanics.note_block_notes`  
@@ -585,7 +635,9 @@ size of the stack minus one.
 Tells you the note the note block has been tuned to when right-clicking
 it in your hotbar.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/432/original/e2613b01e0aa056d.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/432/small/e2613b01e0aa056d.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/432/original/e2613b01e0aa056d.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/432/small/e2613b01e0aa056d.png"/>
+</a>
 
 ## Spiders Can't Climb Glazed Terracotta (New In 1.0.2)
 **Key:** `minor_mechanics.spiders_cant_climb_glazed_terracotta`  
@@ -596,7 +648,9 @@ chore if you go to the trouble to make glazed terracotta.
 
 Logic: Slime blocks can't stick to glazed terracotta.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/original/69abbcd7e1c44f03.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/small/69abbcd7e1c44f03.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/original/69abbcd7e1c44f03.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/703/small/69abbcd7e1c44f03.png"/>
+</a>
 
 ## Spiders Can't Climb While Wet (New In 1.2.3)
 **Key:** `minor_mechanics.spiders_cant_climb_while_wet`  
@@ -617,7 +671,9 @@ air on its north, east, south, and west faces. In case of a tie, air
 wins. Makes terraforming lakes and building canals, etc much less
 frustrating.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/179/original/9bbe9e5c0d8fd55b.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/179/small/9bbe9e5c0d8fd55b.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/179/original/9bbe9e5c0d8fd55b.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/179/small/9bbe9e5c0d8fd55b.png"/>
+</a>
 
 ## Invisibility Splash On Inanimates (New In 1.1.1)
 **Key:** `minor_mechanics.invisibility_splash_on_inanimates`  
@@ -631,7 +687,9 @@ absorb and eventually eliminate the compound, and when drank it exudes from the
 pores, but inanimate objects do not have metabolisms, so the invisibility hangs
 around indefinitely unless washed off. Don't @ me about skeletons.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/222/original/d813d6e748dfffb1.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/222/small/d813d6e748dfffb1.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/222/original/d813d6e748dfffb1.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/222/small/d813d6e748dfffb1.png"/>
+</a>
 
 ## Fire Aspect Is Flint And Steel (New In 1.1.1)
 **Key:** `minor_mechanics.fire_aspect_is_flint_and_steel`  
@@ -644,7 +702,9 @@ flint and steel.
 
 Since it emulates clicking with a Flint and Steel, it's highly compatible.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/147/original/531193fa3bb160c2.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/147/small/531193fa3bb160c2.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/147/original/531193fa3bb160c2.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/147/small/531193fa3bb160c2.png"/>
+</a>
 
 # Mechanics
 
@@ -659,7 +719,9 @@ various vanilla mechanics including fire and undead burning.
 
 Touching lava removes wetness.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/449/original/f87e8f077bce45c2.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/449/small/f87e8f077bce45c2.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/449/original/f87e8f077bce45c2.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/449/small/f87e8f077bce45c2.png"/>
+</a>
 
 ## Slow Fall Splash On Inanimates (New In 1.1.1)
 **Key:** `mechanics.slowfall_splash_on_inanimates`  
@@ -669,7 +731,9 @@ Slow fall splash potions affect inanimates (minecarts, arrows, etc)
 making them unaffected by gravity. They will become normally affected
 again if they become wet. This is kind of overpowered.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/136/original/3fd0d908b211254f.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/136/small/3fd0d908b211254f.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/136/original/3fd0d908b211254f.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/526/136/small/3fd0d908b211254f.png"/>
+</a>
 
 # Balance
 
@@ -727,7 +791,9 @@ multiple methods in the furnace minecart entity. If you have another
 mod that changes furnace minecarts (wow!) then you'll need to disable
 this.</i>
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/498/original/2fc2d0b65f725928.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/498/small/2fc2d0b65f725928.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/498/original/2fc2d0b65f725928.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/501/498/small/2fc2d0b65f725928.png"/>
+</a>
 
 ## Tridents Accept Power
 **Key:** `balance.tridents_accept_power`  
@@ -740,7 +806,9 @@ Impaling, which is exclusive to water.
 
 Power is considered incompatible with Sharpness and Impaling.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/366/original/94cd101c4369072b.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/366/small/94cd101c4369072b.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/366/original/94cd101c4369072b.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/505/366/small/94cd101c4369072b.png"/>
+</a>
 
 ## Tridents Accept Sharpness
 **Key:** `balance.tridents_accept_sharpness`  
@@ -751,7 +819,9 @@ melee damage. See above for justification.
 
 Sharpness is considered incompatible with Power and Impaling.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/487/original/afc8406f5e3f896e.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/487/small/afc8406f5e3f896e.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/487/original/afc8406f5e3f896e.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/487/small/afc8406f5e3f896e.png"/>
+</a>
 
 ## Bedrock-Like Impaling
 **Key:** `balance.bedrock_impaling`  
@@ -763,7 +833,9 @@ water or rain (i.e. is wet), instead of only aquatic mobs.
 
 Interacts with Enhanced Moistness.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/524/original/e6675094d120a786.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/524/small/e6675094d120a786.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/524/original/e6675094d120a786.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/507/524/small/e6675094d120a786.png"/>
+</a>
 
 (Demo video also has Enhanced Moistness enabled and is from before the sounds for
 entities dripping was finalized.)
@@ -775,7 +847,9 @@ entities dripping was finalized.)
 Creeper explosions deal entity damage, but not block damage, even
 if mobGriefing is true.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/496/original/21dde7854d3eb654.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/496/small/21dde7854d3eb654.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/496/original/21dde7854d3eb654.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/496/small/21dde7854d3eb654.png"/>
+</a>
 
 ## Anvils Take Damage Only When Falling (New In 1.1)
 **Key:** `balance.anvil_damage_only_on_fall`  
@@ -796,7 +870,9 @@ for more info.
 Also works with nonplayer entities, where it is affected by their drop
 chance table.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/818/original/8d0d5dc549701aee.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/818/small/8d0d5dc549701aee.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/818/original/8d0d5dc549701aee.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/527/818/small/8d0d5dc549701aee.png"/>
+</a>
 
 ## Drop More Experience On Death (New In 1.2.1)
 **Key:** `balance.drop_more_exp_on_death`  
@@ -840,7 +916,9 @@ On server, prevents the sound from playing at all for everyone.
 Players falling into the void teleports them back to the last place they
 were on the ground and deals 6 hearts of damage.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/original/37944dd5117683a0.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/small/37944dd5117683a0.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/original/37944dd5117683a0.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/508/544/small/37944dd5117683a0.png"/>
+</a>
 
 ## Drop Experience With keepInventory (New In 1.2.1)
 **Key:** `weird_tweaks.drop_exp_with_keepinventory`  
@@ -931,7 +1009,9 @@ This looks pretty neat.
 Back in Survival Test, drops blinked white to make them stand out more. This is
 an implementation of that. <a href="https://pool.jortage.com/sleepingtown/media_attachments/files/105/439/549/214/351/146/original/645ec549ca734c85.mp4">Here's a Survival Test video, so you can see what I'm talking about.</a>
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/105/438/876/786/329/654/original/33fa914541bb4e99.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/105/438/876/786/329/654/small/33fa914541bb4e99.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/105/438/876/786/329/654/original/33fa914541bb4e99.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/105/438/876/786/329/654/small/33fa914541bb4e99.png"/>
+</a>
 
 # Pedantry
 ## TNT Is Dynamite (New In 1.0.1)
@@ -966,7 +1046,9 @@ Oak trees become apple trees. Because oak trees do not grow apples.
 
 Any amount of damage done to an entity is unconditionally fatal.
 
-<video src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/802/original/de65e3111ff5d19c.mp4" poster="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/802/small/de65e3111ff5d19c.png"/>
+<a href="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/802/original/de65e3111ff5d19c.mp4">
+<img title="Demonstration video" src="https://pool.jortage.com/sleepingtown/media_attachments/files/003/511/802/small/de65e3111ff5d19c.png"/>
+</a>
 
 ## Weapons Accept Silk (New In 1.1.2)
 **Key:** `situational.weapons_accept_silk`  
