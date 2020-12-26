@@ -19,6 +19,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Uncap Menu FPS (New In 1.2)](#uncap-menu-fps-new-in-12)
   * [Adventure Tags In Survival (New In 1.2.1)](#adventure-tags-in-survival-new-in-121)
   * [Stable Cacti (New In 1.2.3)](#stable-cacti-new-in-123)
+  * [Boundless Levels (New In 1.2.5)](#boundless-levels-new-in-125)
 - [Utility](#utility)
   * [Mods Command](#mods-command)
   * [Legacy Command Syntax](#legacy-command-syntax)
@@ -28,6 +29,7 @@ It's specifically designed to work if it's only on the server or only on the cli
   * [Taggable Players](#taggable-players)
   * [CanHit (New In 1.2.1)](#canhit-new-in-121)
   * [Item Despawn Control (New In 1.1)](#item-despawn-control-new-in-11)
+  * [/i And More (New In 1.2.5)](#i-and-more-new-in-125)
 - [Tweaks](#tweaks)
   * [Creepers Explode When On Fire](#creepers-explode-when-on-fire)
   * [Tridents In Void Return](#tridents-in-void-return)
@@ -256,6 +258,15 @@ a space, so cactus randomizers and cactus farms still work.
 
 <img src="https://blob.jortage.com/blobs/5/33a/533a41317d03cd0e4c4e8875ba9dc1f34af4c5c0c970501072e4b568c28c1442d8502be5928717f447abfd509ea6c8337317bf458489ee3a04d0c89656fdaa2f" alt="The Cube of Pain"/>
 
+## Boundless Levels (New In 1.2.5)
+**Key:** `fixes.boundless_levels`  
+**Client Only**  
+
+Replaces translation strings for potion and enchantment levels with
+a dynamic algorithm that supports arbitrarily large numbers.
+
+<img src="https://blob.jortage.com/blobs/d/3f5/d3f5f1a13ed2dfc3083ea632a2c167574a119b68c545a4467a99d666dd975cf2581a4ba81f4413a1907682c973bcd8c9f94303f63cc25285b6b86d9cfa82aef7"/>
+
 # Utility
 
 ## Mods Command
@@ -368,6 +379,17 @@ are on the item, if the item is cursed, and arbitrary NBT booleans.
 
 See the [default config](https://github.com/unascribed/Fabrication/blob/trunk/src/main/resources/default_item_despawn_config.ini)
 for more details.
+
+## /i And More (New In 1.2.5)
+**Key:** `utility.i_and_more`  
+**Server Only**  
+**Requires Fabric API**  
+
+Adds /i, /item, /more, and /fenchant commands.
+
+/i and /item are shorthand for /give to yourself, and /more increases
+the size of your held item's stack. /fenchant is like /enchant but it
+ignores all restrictions.
 
 # Tweaks
 
