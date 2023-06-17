@@ -1,1 +1,1 @@
-[This wiki has been moved!](https://unascribed.com/fabrication/)
+# The location of the actuall wiki is : https://falsehoodmc.github.io/
