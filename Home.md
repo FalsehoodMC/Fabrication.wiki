@@ -1,1 +1,1 @@
-# The location of the actuall wiki is : https://falsehoodmc.github.io/
+# Current wiki located at : https://falsehoodmc.github.io/
